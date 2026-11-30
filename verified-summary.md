@@ -774,65 +774,23 @@
 | vizreport | `MagicalYuYu/vizreport` | 用一个零依赖的 HTML 文件做富交互报告的 Claude Code skill，人人可用。 |
 | web-to-design-md | `Paidax01/web-to-design-md` | AI Skill：把任意网站扒成 Stitch 风格 DESIGN.md 设计系统文档 + HTML 预览（DOM 证据优先，支持明暗双主题） |
 
-## ai-prompts/（148个）
+## ai-prompts/（4个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
-| 让 Agent 做 3D 平台跳跃游戏的提示词 | 官网 x.com | 作者用来让编程 Agent 做小型 3D 游戏的原始提示词，灵感来自 @felixrieseberg，要求小范围但画质对标 3A 平台跳跃游戏。 |
-| accept-skill | `Xyronb1/accept-skill` | /accept 命令式 skill：先把提示词澄清到位再动手，且不改变原意，英土双语，也能在 ChatGPT 与 Claude 对话里用。 |
-| AI 图片反推提示词 | — | 通过专业 AI 视觉分析师视角，对图片进行全面拆解分析，提取可复刻的生图提示词，中英文对照输出。 |
-| ai-project-management-prompt-library | `MayerAnnamaria/AI-project-management-prompt-library` | 给 IT 项目经理的 AI 提示词与框架库：立项、计划、风险、汇报、干系人与治理十组可复用的成套模板。 |
-| AI Prompt Library | `AmeliaCZQ/Ai-Prompt-Library` | 小学五年级数学教师用的 AI 提示词库网页，含成套可复制的提示词卡片。 |
-| ai-role-audience-prompt | 官网 x.com | 别只说“做什么”，还要说“以谁的身份、为谁做”：给 AI 设定角色和场景，标题是“多说请和谢谢”，真正的干货是角色加场景的写法。 |
-| ai-video-viral-3-step-pipeline | 官网 x.com | 作者说决定播放量的不是模型而是提示词这一步，第一步让 Claude 帮你写，要它给出这 4 样： |
-| aiprm | 官网 app.aiprm.com | AIPRM 是 ChatGPT 与 Claude 的现成提示词库，可浏览数千条提示词，直接在 ChatGPT / Claude 里用。 |
-| anime-sref-duo-yumesyokunin | 官网 x.com | 日本作者说“用起来很顺手”的两组动漫风 sref，各配了图。 |
-| ask-before-you-work-prompt | 官网 x.com | 丢一句「帮我写能涨粉的推文」，它多半直接上震惊体。 |
-| Awesome GPT Image 2 Prompts | `davidwuw0811-boop/awesome-gpt-image2-prompts` | Awesome GPT Image 2 Prompts 是一个开源的 GPT Image 2 提示词合集，收录 490 条提示词，支持中英文搜索、分类筛选、一键复制与效果图预览。 |
-| Awesome Nano Banana Pro Prompts Curated | `danielas2022/awesome-nano-banana-pro-prompts-curated` | 提供 Nano Banana Pro 的商用产品摄影、肖像与海报提示词合集，可直接复制使用。 |
-| awesome-web-prompts | `DexZane/awesome-web-prompts` | Web 开发向的优质 prompt 精选合集 |
-| Bibliotheca | `Shitsuten/Bibliotheca` | Bibliotheca 是人机恋圈子里散落各处的教程与分享的整合索引，来源主要是推特上各位老师的开源分享，内容按 Prompt 工程、记忆系统、能力延伸、前端/UI、综合、API 使用/省钱等分类整理，共收录 40 余条带说明的链接。 |
-| c1-comms | `commahawk/c1-comms` | 把已写好的草稿改写成忙碌的上级一眼能行动的版本 Agent Skill，先给结论、事实与判断分开、数字落到决策上。 |
-| CarolynIott 本周 sref 合集 | 官网 x.com | 一周攒下来的 Midjourney 风格码一次放出，含单码、混合码和一个 moodboard，带 4 张效果图。 |
-| character-reference-card-prompt | 官网 x.com | 连出 6 张脸不漂：先出一张 3:2 横版设定卡当参考，后面只改场景。 |
-| ChatGPT Images 官方生图流程 | 官网 x.com | 这条方法帖编译自 OpenAI 帮助中心《Images in ChatGPT》，讲清 ChatGPT Images 的官方流程：先选模板，再让 AI 追问补齐细节，核心是编辑时要改哪一块，就得把那块写进提示词。 |
-| chief-prompt-engineer-system-prompt | 官网 x.com | 复制给 ChatGPT / Claude / Gemini / Grok 都能用：你只管说想干什么，它负责诊断、按结构改写，再给一套完整版和一套省 Token 的精简版。 |
-| Chief Work Buddy 协作原则 | — | 首席工作伙伴协作原则：让 AI 主动补全遗漏、独立判断、持续推进工作的结对协作方式。 |
-| Cinematic AI Prompt Library | `emelsproduction/cinematic-ai-prompt-library` | Cinematic AI Prompt Library 是一个开源的电影感 AI 图片与视频提示词合集，另有工作流与制作技巧，按图片提示词、视频提示词、角色一致性、镜头技巧与文档分目录整理。 |
-| cinematic-color-grading-modules | 官网 x.com | 一篇收藏近 600 的调色实验：52 张图测完发现，提示词里写 ARRI / 柯达型号几乎没用，真正起作用的是光和颜色的描述；写「血红」模型真的会画出血。 |
-| Claude 代码录制产品演示片提示词 | 官网 x.com | 这条提示词让 Claude 用代码录完整支产品演示片，演示视频里的点击、缩放和光标都不是人手录的，技术栈为 Playwright、Chrome DevTools Protocol、Remotion、ffmpeg。 |
-| claude-skills-hristiyaniliev06 | `HristiyanIliev06/claude-skills` | 9 个通用提示词与生产力 Skill 合集：提示词工程、对话审计、文档智能、测试数据生成与项目健康检查。 |
-| Comfyui Prompt Library | `carakan/comfyui-prompt-library` | 在 ComfyUI 中用下拉菜单选取并保存提示词条目，供任意接受字符串的节点复用。 |
-| copy | `xJohnnyBBadx/copy` | 给 AI 助手以资深编辑与创意总监的判断力，先诊断再改写、核查说法、保留作者声音的文案技能。 |
-| 10 条去“AI 味”的写作提示词 | 官网 x.com | 一个 thread，10 条提示词专治 ChatGPT 文风，比如去套话、模仿你自己的文风、口语化。 |
-| 9 个去 AI 味提示词 | 官网 x.com | 这 9 条写作提示词能把 AI 味的汇报和邮件改得像人写的，用法是把初稿依次贴进下列指令，适用于 ChatGPT / Claude。 |
-| Debug Two Modes | — | 处理报错时的两段式提示词模板：普通版让 AI 直接修；优化版强制 AI "先诊断、后动手"——先追踪完整调用链路定位第一次出错的位置，再区分表层现象、直接诱因、根本原因，给出多套修复方案供人选定后才允许改代码。 |
-| DesignPrompts | 官网 designprompts.dev | DesignPrompts 是一个 UI 设计提示词库，提供 12 种页面模板（SaaS 发布、移动应用、等候名单、开发者工具等）和 48 种外观风格，同一页面可在不同风格下对照查看，每种风格附可复制的提示词。 |
 | Designer Site Studio Website | `neuronsarealsocool/designer-site-studio-website` | 响应式开放网站库：收录高端设计提示词、参考包与关联素材，可直接浏览使用。 |
-| deslop | `jchook/deslop` | 写开发者文本时自动套用清晰、经济的散文标准的技能，覆盖注释、文档、提交信息与 RFC。 |
-| Dreamina Prompt Skill | `sabdakan/dreamina-prompt-skill` | 为 Dreamina 写提示词、选设置，做 Seedream 图片与 Seedance 视频，保持风格角色一致。 |
-| epic-narrative-poster-prompt | 官网 x.com | 把作品名和角色名填进方框，让角色侧脸剪影里长出整个世界观，做同人海报、收藏卡很出片。 |
-| fable-5-2-prompting | `sktjgudals/fable-5-2-prompting` | 非官方 agent skill：按 Anthropic 的 Fable 5.2 提示词指南，审计与调优提示词、CLAUDE.md、skill 与 harness。 |
-| face-lock-identity-prompt | 官网 x.com | 用自己照片当参考图时防止 Nano Banana / ChatGPT 换脸的一段通用指令，作者放在回帖里。 |
-| felt-clown-dance-sref | 官网 x.com | 静帧用 Artedeingenio 的 sref 在 MJ 出图，再用 Grok 做动画，视频提示词和变体在回复区： |
-| 首尾帧插值 | 官网 x.com | 这条方法帖讲清首尾帧插值的做法：上传开头、结尾两张静照，只写中间运镜，让模型补帧，解决单图「让照片动起来」到不了指定结尾的问题，例如产品片最后的商标特写。 |
-| flowgpt | 官网 flowgpt.com | FlowGPT 是 ChatGPT 的可视化界面，帮你快速创建内容；社区里有 100+ AI 提示词可直接用，支持上传文档（PDF、docx、txt）或网页链接再向 ChatGPT 提问。 |
-| 美食 ASMR 微剧情工作流 | 官网 x.com | 这条工作流用 Midjourney `--cref`（角色锁定）和 `--sref`（风格锁定）固定日式复古厨房与围裙主角，再把静图导入 Kling / Runway Gen-3 做动态，局部动态提示词用英文更准。 |
-| Frames Before Film | `brinvest92/frames-before-film` | 以一站式静态网站提供六课 AI 电影课程、42 张可复制提示词卡与作品展示。 |
-| fullprompt | `sf-ryanyan/fullprompt` | 把一句话粗糙想法写成可直接复制的完整 AI 提示词，覆盖 AI 视频、图片、会说话的虚拟形象脚本与故事板。 |
-| glitterpixely-triple-sref | 官网 x.com | Midjourney 原图直出，600 赞的梦幻风： |
-| Google Flow Prompt Check | `kanno321-create/google-flow-prompt-check` | 在点生成之前检查 Google Flow（Veo）、Kling 等图生视频提示词，揪出七种白白浪费额度的毛病。 |
-| Grill-Me | `mattpocock/skills` | 一个无状态、可移植的 Skill，对计划或设计进行 relentless 采访，直到每一分支的决策树都解决，达成共同理解。 |
-| haute-couture-watercolor-fashion | 官网 x.com | 水墨线条加半透明水彩加冷压纸纹理，时装插画感很高级。 |
 | hidden-whatsapp-group-prompt | 官网 x.com | 开着记忆功能试，会编出 ChatGPT、Claude、Gemini 背后吐槽你的群聊： |
 | i-have-adhd | `ayghri/i-have-adhd` | 一个阻止 coding agent 把答案埋在废话里的技能：强制行动优先、编号列表、ADHD 友好的输出风格。 |
-| Lapidary | `hvmidwvli/lapidary` | 把口述的需求变成专家级提示词并执行；--copy 只给提示词。 |
-| 灯光人体彩绘框架提示词 | 官网 x.com | 用投影光把图案打在人物和背景上，做出“用光完成人体彩绘”的艺术摄影感，方括号内容可替换为自己的背景、主色、图案与投射方向。 |
-| llm-conflict-guide | `yushu0820/llm-conflict-guide` | LLM 吵架指南：如何让大模型停止套话、正面回应 |
-| Lovimg | 官网 lovimg.com | Lovimg 是一个免费 AI 图片提示词库，收录 10,112 条提示词，覆盖 ChatGPT、GPT Image 2、Nano Banana 与 Seedance 2.0，每条提示词附生成效果图，可按模型与用途（产品、肖像、海报、UI 等）筛选，直接复制使用。 |
-| mdh-advanced-humanizer | `MdHashim1011/mdh-advanced-humanizer` | 像细心的编辑一样改写文字的 Agent Skill，保留事实、数字、引用与否定含义，只让行文读起来更自然。 |
-| MeiGen | 官网 www.meigen.ai | MeiGen 是一个免费提示词库，收录 GPT 生图、Nano Banana、Seedance 提示词，按分类浏览，可直接复制使用。 |
-| minimal-image-to-video-test-prompt | 官网 x.com | 同一句话丢给 Kling、Muse、Seedance、Grok video 对比谁更会自由发挥，懒人测试模型的好办法： |
+| Life Envision | `SamBrookfield/skills` | 通过自适应对话，引导一个人把想要的生活描绘得具体细致：住哪、工作、人际、经历与想成为谁。 |
+
+## ai-prompts-mj-sref/（41个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| anime-sref-duo-yumesyokunin | 官网 x.com | 日本作者说“用起来很顺手”的两组动漫风 sref，各配了图。 |
+| CarolynIott 本周 sref 合集 | 官网 x.com | 一周攒下来的 Midjourney 风格码一次放出，含单码、混合码和一个 moodboard，带 4 张效果图。 |
+| felt-clown-dance-sref | 官网 x.com | 静帧用 Artedeingenio 的 sref 在 MJ 出图，再用 Grok 做动画，视频提示词和变体在回复区： |
+| glitterpixely-triple-sref | 官网 x.com | Midjourney 原图直出，600 赞的梦幻风： |
 | mj-sref-3d-storybook | 官网 x.com | 柔和粉彩、油画笔触加黄昏金光，梦幻童话感拉满，适合做绘本插画风的 3D 动画质感画面。 |
 | mj-sref-90s-cyberpunk-animation | 官网 x.com | 霓虹光、戏剧化打光，像失传的 90 年代科幻动画截图，适合游戏美术、动漫海报、专辑封面。 |
 | mj-sref-airy-blue-morning | 官网 x.com | airina 的早安图 sref，柔和的蓝调和安静气氛，适合人物和风景： |
@@ -867,65 +825,142 @@
 | mj-sref-woodcut-gothic-bw | 官网 x.com | 细墨线、木刻纹理和戏剧性阴影，做专辑封面、时装大片、海报或图像小说都合适。 |
 | mj-v82-clean-2d-character-design-sref | 官网 x.com | 线条利落、表情生动、配色鲜亮的干净 2D 角色设计风，帖里一口气放了 20 张不同时代和文化的角色图。 |
 | mj-weird-sref-artisin | 官网 x.com | 偏奇趣、超现实的风格，想要点不一样的可以玩玩。 |
-| Muse Video Prompts | `apimodels/muse-video-prompts` | Muse Video Prompts 收录 204 条创作者在 X 上发布过的 Muse 实测视频提示词，每条注明作者与原帖链接，按 13 类筛选（自拍、Vlog、转场、古风、ASMR、电影感剧情等），可搜索、一键复制，另有可浏览的在线版。 |
-| Muse AI 视频工作流空间提示词 | `apimodels/muse-video-prompts；再加一个模板句式区，沉淀镜头简报、运动模式、视听工作流的复用模板。` | 这条提示词能在 Muse 里搭一个「AI 视频工作流空间」，从一句话想法出发，一路走到可发布的成片，整个过程都在一个空间里完成，不用跳出到别的工具。 |
-| Museai Templates | `git-fed/museai-templates` | 深色可搜索的提示词库，含 130 条即贴即用的提示词，把日常需求变成文档、页面与小应用。 |
-| My Prompt Library | `Homesteadnotepade/My-Prompt-Library` | My Prompt Library 是一个 AI 提示词库，核心是一个单文件 HTML 提示词生成器应用（My_Prompt_Generator_No_Delete.html），带搜索、分类、详情查看与复制按钮，内置 50 条图片与视频 starter 提示词。 |
-| Mypowerprompts | `JohnMcCleskey/mypowerprompts` | 免费公开的提示词、思维框架与 agent 包货架。 |
+| niji-8-samurai-sref | 官网 x.com | niji 8 的东方武者风 sref，盔甲和气势都很足。 |
+| niji-out-of-the-blue-cloud-sref | 官网 x.com | 蓝天白云的梦幻二次元调子，帖里 7 张图都很清透。 |
+| november-triple-sref-mix | 官网 x.com | 一个词 + 三个风格码混出来的秋天感： |
+
+## ai-prompts-image-gen/（23个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| character-reference-card-prompt | 官网 x.com | 连出 6 张脸不漂：先出一张 3:2 横版设定卡当参考，后面只改场景。 |
+| ChatGPT Images 官方生图流程 | 官网 x.com | 这条方法帖编译自 OpenAI 帮助中心《Images in ChatGPT》，讲清 ChatGPT Images 的官方流程：先选模板，再让 AI 追问补齐细节，核心是编辑时要改哪一块，就得把那块写进提示词。 |
+| cinematic-color-grading-modules | 官网 x.com | 一篇收藏近 600 的调色实验：52 张图测完发现，提示词里写 ARRI / 柯达型号几乎没用，真正起作用的是光和颜色的描述；写「血红」模型真的会画出血。 |
+| epic-narrative-poster-prompt | 官网 x.com | 把作品名和角色名填进方框，让角色侧脸剪影里长出整个世界观，做同人海报、收藏卡很出片。 |
+| face-lock-identity-prompt | 官网 x.com | 用自己照片当参考图时防止 Nano Banana / ChatGPT 换脸的一段通用指令，作者放在回帖里。 |
+| haute-couture-watercolor-fashion | 官网 x.com | 水墨线条加半透明水彩加冷压纸纹理，时装插画感很高级。 |
+| 灯光人体彩绘框架提示词 | 官网 x.com | 用投影光把图案打在人物和背景上，做出“用光完成人体彩绘”的艺术摄影感，方括号内容可替换为自己的背景、主色、图案与投射方向。 |
 | Nano Banana 2 高级时装大片 | 官网 x.com | 低机位、大理石楼梯、羽毛黑裙的杂志风时装照，换人物和服装就能复用，适用于 Nano Banana 2。 |
 | nano-banana-pose-swap | 官网 x.com | 图 1 放人物、图 2 放姿势，就能让同一个角色摆出各种动作，做全套角色设定很省事。 |
 | Nano Banana 产品静物广告提示词 | 官网 x.com | 这条提示词能把蛋白饮料瓶做成高端商业广告图，3:4 竖构图、水珠冷凝、牛奶漩涡、蓝莓薄荷点缀，配「午夜蓝到琥珀」的渐变背景，改品牌名和道具即可复用。 |
 | niji-8-character-sheet-template | 官网 x.com | 把花括号换成自己的角色描述，就能出全身双视图 + 脸部特写的设定图，做 OC 很方便（当日文生图里收藏最多的一条，200+ 收藏）。 |
 | niji-8-chibi-fullbody-template | 官网 x.com | 韩国作者的 niji 8 试玩模板，把 `{Character Description}` 换成你的角色描述，就能出白底 Q 版全身立绘。 |
-| niji-8-samurai-sref | 官网 x.com | niji 8 的东方武者风 sref，盔甲和气势都很足。 |
-| niji-out-of-the-blue-cloud-sref | 官网 x.com | 蓝天白云的梦幻二次元调子，帖里 7 张图都很清透。 |
-| noodle-shop-8s-video-template | 官网 x.com | 治「像幻灯片」：把 8 秒拆成 0–2 / 2–5 / 5–8 三段，每段写清动作和运镜。 |
-| november-triple-sref-mix | 官网 x.com | 一个词 + 三个风格码混出来的秋天感： |
-| OpenNana | 官网 opennana.com | OpenNana 是一个中文提示词图库，可浏览和搜索 GPT Image 2、Nano Banana 2/Pro、Seedance 2.0 等 AI 图片与视频提示词案例，按模型筛选，探索灵感。 |
 | oriental-paper-relief-poster-prompt | 官网 x.com | 把东方美学、纸本浮雕、微缩空间和超现实意象捆在一起的通用生图提示词，把换成你要的就行。 |
 | 照片转手绘小人 | 官网 x.com | 把照片变成圆滚滚、扁平风的手绘卡通全身像，方括号里换成自己的主体、衣服、动作和配色即可复用。 |
-| 姿势提示词生成器 | `anhao/ai-pose-gallery-zh），原库` | 这条提示词能在 Muse 里建一个「姿势提示词生成器」，点一张火柴人姿势，分别写出 Seedance 视频、Kling 视频、FLUX 图片、Midjourney 图片四种格式的提示词，每种写清姿势、机位、身体朝向，一键复制。 |
-| prompt-distiller | `obaidaarkan915-debug/prompt-distiller` | 把啰嗦的语音口述提示词蒸馏成干净、简洁、有指向的提示词的 Skill。 |
-| prompt-eng-interactive-tutorial | `anthropics/prompt-eng-interactive-tutorial` | Anthropic 官方的交互式提示词工程教程，边练边学。 |
-| Prompt Engineering By Vicky | `abvicky/prompt-engineering-by-vicky` | 从零到精通的提示词工程学习指南，含 18 个模块、60 个模板与练习。 |
-| Prompt Kit | `varun642002/prompt-kit` | 把团队的优质提示词收进一个可安装、可评审的共享斜杠命令库。 |
+| pure-blue-editorial-portrait-prompt | 官网 x.com | 一整段写得很细的人像提示词，结构（背景→构图→人物→发型→肤色→光线）可以当模板套。 |
+| 雨夜书店 | 官网 x.com | 雨夜书店橱窗和打盹的橘猫，图片提示词和视频提示词都给全了，短小好抄。 |
+| replace-background-no-cutout-prompt | 官网 x.com | 上传原图、竖图 3:4，作者的重点是别只写"换个背景"，要把光线、接触阴影、边缘环境色都写进去： |
+| restore-old-photo-prompt | 官网 x.com | 别只写"帮我修复"，脸会被磨成塑料。 |
+| sleeping-fox-golden-butterflies-prompt | 官网 x.com | 冬天绘本风，sref 已经混好了，换个小动物也能复用： |
+| snowy-owl-winter-storybook-prompt | 官网 x.com | 冬日绘本风，换个小动物主角就能复用： |
+| surreal-macro-studio-template | 官网 x.com | 把方括号换成「日常物品 / 意想不到的材质 / 矛盾现象」，比如冰做的火柴上燃着火苗，一套公式能出一整个系列。 |
+| two-person-white-model-swap | 官网 x.com | 图1、图2是要换上去的人物，图3是新背景，适合先用白模摆动作，再把脸和衣服贴上去。 |
+| XXD Panel 359 | `nevertoday/xxd-panel-359` | 把照片主体收进淡色蜡笔大剪影，里面画一个比例全乱的小世界。 |
+
+## ai-prompts-video-prompts/（14个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| ai-video-viral-3-step-pipeline | 官网 x.com | 作者说决定播放量的不是模型而是提示词这一步，第一步让 Claude 帮你写，要它给出这 4 样： |
+| Claude 代码录制产品演示片提示词 | 官网 x.com | 这条提示词让 Claude 用代码录完整支产品演示片，演示视频里的点击、缩放和光标都不是人手录的，技术栈为 Playwright、Chrome DevTools Protocol、Remotion、ffmpeg。 |
+| 首尾帧插值 | 官网 x.com | 这条方法帖讲清首尾帧插值的做法：上传开头、结尾两张静照，只写中间运镜，让模型补帧，解决单图「让照片动起来」到不了指定结尾的问题，例如产品片最后的商标特写。 |
+| 美食 ASMR 微剧情工作流 | 官网 x.com | 这条工作流用 Midjourney `--cref`（角色锁定）和 `--sref`（风格锁定）固定日式复古厨房与围裙主角，再把静图导入 Kling / Runway Gen-3 做动态，局部动态提示词用英文更准。 |
+| Frames Before Film | `brinvest92/frames-before-film` | 以一站式静态网站提供六课 AI 电影课程、42 张可复制提示词卡与作品展示。 |
+| Google Flow Prompt Check | `kanno321-create/google-flow-prompt-check` | 在点生成之前检查 Google Flow（Veo）、Kling 等图生视频提示词，揪出七种白白浪费额度的毛病。 |
+| minimal-image-to-video-test-prompt | 官网 x.com | 同一句话丢给 Kling、Muse、Seedance、Grok video 对比谁更会自由发挥，懒人测试模型的好办法： |
+| Muse Video Prompts | `apimodels/muse-video-prompts` | Muse Video Prompts 收录 204 条创作者在 X 上发布过的 Muse 实测视频提示词，每条注明作者与原帖链接，按 13 类筛选（自拍、Vlog、转场、古风、ASMR、电影感剧情等），可搜索、一键复制，另有可浏览的在线版。 |
+| Muse AI 视频工作流空间提示词 | `apimodels/muse-video-prompts；再加一个模板句式区，沉淀镜头简报、运动模式、视听工作流的复用模板。` | 这条提示词能在 Muse 里搭一个「AI 视频工作流空间」，从一句话想法出发，一路走到可发布的成片，整个过程都在一个空间里完成，不用跳出到别的工具。 |
+| noodle-shop-8s-video-template | 官网 x.com | 治「像幻灯片」：把 8 秒拆成 0–2 / 2–5 / 5–8 三段，每段写清动作和运镜。 |
+| seedance-toddler-rooster-kungfu | 官网 x.com | 可爱又好笑的一条：穿传统红色中式服装的小娃娃站在老石台上，和一只彩色大公鸡打起夸张又好玩的功夫，电影慢镜头、暖金色阳光、中式建筑背景，竖屏 9:16、4K 画质。 |
+| storyboard-first-frame-video-prompt | 官网 x.com | 只给首帧，按 SHOT 1 | 0.0–1.5s 这种时间轴逐镜写动作和台词，动漫风骑士与少女的情绪戏，完整提示词很长，见回帖。 |
+| veo-batch-meta-prompt | 官网 x.com | 在 Flow 的 Agent 模式里，把分镜清单编好号再一次提交，失败了就按编号单独重跑，千万别跳号，不然对不上是哪条坏了。 |
+| 白膜视频替换真人动作视频 | 官网 x.com | 用白膜（白模）动作视频垫底、配人物和场景参考图，生成真人动作视频，示例为太极拳视频。 |
+
+## ai-prompts-writing-prompts/（9个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| c1-comms | `commahawk/c1-comms` | 把已写好的草稿改写成忙碌的上级一眼能行动的版本 Agent Skill，先给结论、事实与判断分开、数字落到决策上。 |
+| copy | `xJohnnyBBadx/copy` | 给 AI 助手以资深编辑与创意总监的判断力，先诊断再改写、核查说法、保留作者声音的文案技能。 |
+| 10 条去“AI 味”的写作提示词 | 官网 x.com | 一个 thread，10 条提示词专治 ChatGPT 文风，比如去套话、模仿你自己的文风、口语化。 |
+| 9 个去 AI 味提示词 | 官网 x.com | 这 9 条写作提示词能把 AI 味的汇报和邮件改得像人写的，用法是把初稿依次贴进下列指令，适用于 ChatGPT / Claude。 |
+| deslop | `jchook/deslop` | 写开发者文本时自动套用清晰、经济的散文标准的技能，覆盖注释、文档、提交信息与 RFC。 |
+| mdh-advanced-humanizer | `MdHashim1011/mdh-advanced-humanizer` | 像细心的编辑一样改写文字的 Agent Skill，保留事实、数字、引用与否定含义，只让行文读起来更自然。 |
+| remove-ai-flavor-three-bans | 官网 x.com | 短到可以直接贴进提示词里。 |
+| reword | `starrybodies/reword` | 从你选定的文字中学习个人文风、再为起草与编辑生成精简文风指南的 Agent Skill，按邮件、消息或长文等不同载体调整写法。 |
+| ste80-humanizer | `Dodaios/ste80-humanizer` | 去掉 AI 写作痕迹、把文字改得像人写的 skill：按维基百科 26 条 AI 写作特征去味，再按 Karpathy 分享的 STE80 方法往简明技术英语靠 80%。 |
+
+## ai-prompts-prompt-libraries/（28个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| ai-project-management-prompt-library | `MayerAnnamaria/AI-project-management-prompt-library` | 给 IT 项目经理的 AI 提示词与框架库：立项、计划、风险、汇报、干系人与治理十组可复用的成套模板。 |
+| AI Prompt Library | `AmeliaCZQ/Ai-Prompt-Library` | 小学五年级数学教师用的 AI 提示词库网页，含成套可复制的提示词卡片。 |
+| aiprm | 官网 app.aiprm.com | AIPRM 是 ChatGPT 与 Claude 的现成提示词库，可浏览数千条提示词，直接在 ChatGPT / Claude 里用。 |
+| Awesome GPT Image 2 Prompts | `davidwuw0811-boop/awesome-gpt-image2-prompts` | Awesome GPT Image 2 Prompts 是一个开源的 GPT Image 2 提示词合集，收录 490 条提示词，支持中英文搜索、分类筛选、一键复制与效果图预览。 |
+| Awesome Nano Banana Pro Prompts Curated | `danielas2022/awesome-nano-banana-pro-prompts-curated` | 提供 Nano Banana Pro 的商用产品摄影、肖像与海报提示词合集，可直接复制使用。 |
+| awesome-web-prompts | `DexZane/awesome-web-prompts` | Web 开发向的优质 prompt 精选合集 |
+| Cinematic AI Prompt Library | `emelsproduction/cinematic-ai-prompt-library` | Cinematic AI Prompt Library 是一个开源的电影感 AI 图片与视频提示词合集，另有工作流与制作技巧，按图片提示词、视频提示词、角色一致性、镜头技巧与文档分目录整理。 |
+| claude-skills-hristiyaniliev06 | `HristiyanIliev06/claude-skills` | 9 个通用提示词与生产力 Skill 合集：提示词工程、对话审计、文档智能、测试数据生成与项目健康检查。 |
+| DesignPrompts | 官网 designprompts.dev | DesignPrompts 是一个 UI 设计提示词库，提供 12 种页面模板（SaaS 发布、移动应用、等候名单、开发者工具等）和 48 种外观风格，同一页面可在不同风格下对照查看，每种风格附可复制的提示词。 |
+| flowgpt | 官网 flowgpt.com | FlowGPT 是 ChatGPT 的可视化界面，帮你快速创建内容；社区里有 100+ AI 提示词可直接用，支持上传文档（PDF、docx、txt）或网页链接再向 ChatGPT 提问。 |
+| Lovimg | 官网 lovimg.com | Lovimg 是一个免费 AI 图片提示词库，收录 10,112 条提示词，覆盖 ChatGPT、GPT Image 2、Nano Banana 与 Seedance 2.0，每条提示词附生成效果图，可按模型与用途（产品、肖像、海报、UI 等）筛选，直接复制使用。 |
+| MeiGen | 官网 www.meigen.ai | MeiGen 是一个免费提示词库，收录 GPT 生图、Nano Banana、Seedance 提示词，按分类浏览，可直接复制使用。 |
+| Museai Templates | `git-fed/museai-templates` | 深色可搜索的提示词库，含 130 条即贴即用的提示词，把日常需求变成文档、页面与小应用。 |
+| Mypowerprompts | `JohnMcCleskey/mypowerprompts` | 免费公开的提示词、思维框架与 agent 包货架。 |
+| OpenNana | 官网 opennana.com | OpenNana 是一个中文提示词图库，可浏览和搜索 GPT Image 2、Nano Banana 2/Pro、Seedance 2.0 等 AI 图片与视频提示词案例，按模型筛选，探索灵感。 |
 | Prompt Library | 官网 www.promptlibrary.pro | Prompt Library 是一个开源提示词库，收录 1,000 条提示词，覆盖软件工程、研究、商业、法律、设计等 10 个领域，提供英文与塞尔维亚语版本，可按分类浏览，中立于模型。 |
 | Prompt Library | `RustyDrops/prompt-library` | 它提供一组经陷阱测试的预提示词，减少 AI 编程助手常犯的错误。 |
-| Prompt Optimizer | `Samuel-Shek/prompt-optimizer-skill` | 把你随手写的一句话、一段粗糙需求、一份混杂的 system prompt，改写成可直接复制给任意 AI 使用的终版提示词。 |
 | promptbase | 官网 promptbase.com | PromptBase 是 AI 提示词市场，号称有 35 万条提示词，覆盖 ChatGPT、Gemini、Claude、Midjourney 等模型，也有免费提示词专区。 |
 | PromptHero | 官网 prompthero.com | PromptHero 是一个老牌综合提示词库，可搜索数百万条 Midjourney、Stable Diffusion、Sora 等模型的 AI 提示词，按模型筛选，每条提示词附生成效果图与完整文本，可直接复制。 |
-| Promptkeep | `kontenlaris-studio/promptkeep` | 小巧私密的 Chrome 扩展，把常复用的 AI 提示词、片段、引言与页面笔记存进一个可搜索的本地库。 |
 | prompts-chat-library | `f/awesome-chatgpt-prompts` | 全球最大的开源提示词库（原 Awesome ChatGPT Prompts），写文案、改简历、学编程、生图公式按场景分类，ChatGPT、Claude、Gemini 通用，免费搜关键词直接复制。 |
 | prompts.chat | `f/prompts.chat` | 免费开源平台，可以找提示词、Skills、工作流和 Bots。 |
 | PROMPTURE Command Library V2.9 | `jarvishl/PROMPTURE-Command-Library-v2.9` | 高性能、移动优先、100% 可离线使用的命令与提示词工程库，面向 AI 时尚。 |
-| pure-blue-editorial-portrait-prompt | 官网 x.com | 一整段写得很细的人像提示词，结构（背景→构图→人物→发型→肤色→光线）可以当模板套。 |
-| 雨夜书店 | 官网 x.com | 雨夜书店橱窗和打盹的橘猫，图片提示词和视频提示词都给全了，短小好抄。 |
-| remove-ai-flavor-three-bans | 官网 x.com | 短到可以直接贴进提示词里。 |
-| replace-background-no-cutout-prompt | 官网 x.com | 上传原图、竖图 3:4，作者的重点是别只写"换个背景"，要把光线、接触阴影、边缘环境色都写进去： |
-| restore-old-photo-prompt | 官网 x.com | 别只写"帮我修复"，脸会被磨成塑料。 |
-| reverse-prompt-three-steps | 官网 x.com | 纯文字复刻一张图的思路，照着做就行：先让模型反推图片提示词，再按反推的提示词文生图对照找差距，改到满意后整合成最终的文生图提示词。 |
-| reword | `starrybodies/reword` | 从你选定的文字中学习个人文风、再为起草与编辑生成精简文风指南的 Agent Skill，按邮件、消息或长文等不同载体调整写法。 |
 | sceneai-art | 官网 sceneai.art | UI 提示词库：现成的 AI 提示词对应精美网页区块与动效落地页，复制粘贴就能让 AI 生成同款 Hero、画廊、作品集等页面，每周上新。 |
-| seedance-toddler-rooster-kungfu | 官网 x.com | 可爱又好笑的一条：穿传统红色中式服装的小娃娃站在老石台上，和一只彩色大公鸡打起夸张又好玩的功夫，电影慢镜头、暖金色阳光、中式建筑背景，竖屏 9:16、4K 画质。 |
-| Life Envision | `SamBrookfield/skills` | 通过自适应对话，引导一个人把想要的生活描绘得具体细致：住哪、工作、人际、经历与想成为谁。 |
-| sleeping-fox-golden-butterflies-prompt | 官网 x.com | 冬天绘本风，sref 已经混好了，换个小动物也能复用： |
 | snack-prompt | 官网 snackprompt.com | Snack Prompt 是 AI 提示词市场：发现、分享与改编社区里的 AI 提示词、图片与自动化流程，是提示词工程师与 AI 搭建者的聚集地。 |
-| snowy-owl-winter-storybook-prompt | 官网 x.com | 冬日绘本风，换个小动物主角就能复用： |
-| ste80-humanizer | `Dodaios/ste80-humanizer` | 去掉 AI 写作痕迹、把文字改得像人写的 skill：按维基百科 26 条 AI 写作特征去味，再按 Karpathy 分享的 STE80 方法往简明技术英语靠 80%。 |
-| storyboard-first-frame-video-prompt | 官网 x.com | 只给首帧，按 SHOT 1 | 0.0–1.5s 这种时间轴逐镜写动作和台词，动漫风骑士与少女的情绪戏，完整提示词很长，见回帖。 |
-| StyleKit | 官网 www.stylekit.top | StyleKit 是面向 AI 生成网页的设计风格库，提供 151+ 种精选风格，每种风格都附可直接复制的提示词、设计 tokens 与组件配方，可导出到 Tailwind、shadcn 与 AI 编码工具。 |
 | Super Prompts | `vaibhav3000/super-prompts` | 经过测试的提示词与 Claude Code skill 共享库。 |
-| surreal-macro-studio-template | 官网 x.com | 把方括号换成「日常物品 / 意想不到的材质 / 矛盾现象」，比如冰做的火柴上燃着火苗，一套公式能出一整个系列。 |
 | system-prompts-leaks | `asgeirtj/system_prompts_leaks` | 按版本收了 Claude Code、Cursor 等 30 多家产品的内部系统提示词，写自己的 system prompt 时照结构改就行。 |
-| Tripo Prompt Skill | `sabdakan/tripo-prompt-skill` | 为 Tripo 生成 3D 模型提前备齐一切：输入图片规范、文生 3D 提示词、材质提示词与设置卡。 |
-| two-person-white-model-swap | 官网 x.com | 图1、图2是要换上去的人物，图3是新背景，适合先用白模摆动作，再把脸和衣服贴上去。 |
-| UI Prompt | 官网 uiprompt.art | UI Prompt 是一个 UI 风格提示词模板库，提供 70+ 种 UI 设计风格的完整提示词，每种风格附一个完整站点示例，复制整套提示词即可让 AI 生成对应风格的界面。 |
-| veo-batch-meta-prompt | 官网 x.com | 在 Flow 的 Agent 模式里，把分镜清单编好号再一次提交，失败了就按编号单独重跑，千万别跳号，不然对不上是哪条坏了。 |
 | Vibe Prompt Library | `pyros-projects/vibe-prompt-library` | 它收集 113 条附带成品截图与完整原文的 vibe coding 提示词并可检索复制。 |
-| Viziya Archprompting | `denkata599/viziya-archprompting` | 为 ChatGPT Images 与 Nano Banana 撰写、修订、诊断和比较图片提示词，强调建筑几何保真。 |
-| 白膜视频替换真人动作视频 | 官网 x.com | 用白膜（白模）动作视频垫底、配人物和场景参考图，生成真人动作视频，示例为太极拳视频。 |
-| XXD Panel 359 | `nevertoday/xxd-panel-359` | 把照片主体收进淡色蜡笔大剪影，里面画一个比例全乱的小世界。 |
 | YouMind 提示词库 | 官网 youmind.com | YouMind 是一个免费 AI 提示词库，收录 30,000+ 条精选的图像、视频与网页提示词，可按媒介或模型筛选，每日更新，每条提示词都附完整文本与生成效果。 |
+
+## ai-prompts-prompt-engineering/（19个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| 让 Agent 做 3D 平台跳跃游戏的提示词 | 官网 x.com | 作者用来让编程 Agent 做小型 3D 游戏的原始提示词，灵感来自 @felixrieseberg，要求小范围但画质对标 3A 平台跳跃游戏。 |
+| accept-skill | `Xyronb1/accept-skill` | /accept 命令式 skill：先把提示词澄清到位再动手，且不改变原意，英土双语，也能在 ChatGPT 与 Claude 对话里用。 |
+| AI 图片反推提示词 | — | 通过专业 AI 视觉分析师视角，对图片进行全面拆解分析，提取可复刻的生图提示词，中英文对照输出。 |
+| ai-role-audience-prompt | 官网 x.com | 别只说“做什么”，还要说“以谁的身份、为谁做”：给 AI 设定角色和场景，标题是“多说请和谢谢”，真正的干货是角色加场景的写法。 |
+| ask-before-you-work-prompt | 官网 x.com | 丢一句「帮我写能涨粉的推文」，它多半直接上震惊体。 |
+| Bibliotheca | `Shitsuten/Bibliotheca` | Bibliotheca 是人机恋圈子里散落各处的教程与分享的整合索引，来源主要是推特上各位老师的开源分享，内容按 Prompt 工程、记忆系统、能力延伸、前端/UI、综合、API 使用/省钱等分类整理，共收录 40 余条带说明的链接。 |
+| chief-prompt-engineer-system-prompt | 官网 x.com | 复制给 ChatGPT / Claude / Gemini / Grok 都能用：你只管说想干什么，它负责诊断、按结构改写，再给一套完整版和一套省 Token 的精简版。 |
+| Chief Work Buddy 协作原则 | — | 首席工作伙伴协作原则：让 AI 主动补全遗漏、独立判断、持续推进工作的结对协作方式。 |
+| Debug Two Modes | — | 处理报错时的两段式提示词模板：普通版让 AI 直接修；优化版强制 AI "先诊断、后动手"——先追踪完整调用链路定位第一次出错的位置，再区分表层现象、直接诱因、根本原因，给出多套修复方案供人选定后才允许改代码。 |
+| fable-5-2-prompting | `sktjgudals/fable-5-2-prompting` | 非官方 agent skill：按 Anthropic 的 Fable 5.2 提示词指南，审计与调优提示词、CLAUDE.md、skill 与 harness。 |
+| Grill-Me | `mattpocock/skills` | 一个无状态、可移植的 Skill，对计划或设计进行 relentless 采访，直到每一分支的决策树都解决，达成共同理解。 |
+| Lapidary | `hvmidwvli/lapidary` | 把口述的需求变成专家级提示词并执行；--copy 只给提示词。 |
+| llm-conflict-guide | `yushu0820/llm-conflict-guide` | LLM 吵架指南：如何让大模型停止套话、正面回应 |
+| prompt-distiller | `obaidaarkan915-debug/prompt-distiller` | 把啰嗦的语音口述提示词蒸馏成干净、简洁、有指向的提示词的 Skill。 |
+| prompt-eng-interactive-tutorial | `anthropics/prompt-eng-interactive-tutorial` | Anthropic 官方的交互式提示词工程教程，边练边学。 |
+| Prompt Engineering By Vicky | `abvicky/prompt-engineering-by-vicky` | 从零到精通的提示词工程学习指南，含 18 个模块、60 个模板与练习。 |
+| Prompt Optimizer | `Samuel-Shek/prompt-optimizer-skill` | 把你随手写的一句话、一段粗糙需求、一份混杂的 system prompt，改写成可直接复制给任意 AI 使用的终版提示词。 |
+| reverse-prompt-three-steps | 官网 x.com | 纯文字复刻一张图的思路，照着做就行：先让模型反推图片提示词，再按反推的提示词文生图对照找差距，改到满意后整合成最终的文生图提示词。 |
+| Viziya Archprompting | `denkata599/viziya-archprompting` | 为 ChatGPT Images 与 Nano Banana 撰写、修订、诊断和比较图片提示词，强调建筑几何保真。 |
+
+## ai-prompts-prompt-tools/（10个）
+
+| Skill | 仓库 | 备注 |
+|---|---|---|
+| Comfyui Prompt Library | `carakan/comfyui-prompt-library` | 在 ComfyUI 中用下拉菜单选取并保存提示词条目，供任意接受字符串的节点复用。 |
+| Dreamina Prompt Skill | `sabdakan/dreamina-prompt-skill` | 为 Dreamina 写提示词、选设置，做 Seedream 图片与 Seedance 视频，保持风格角色一致。 |
+| fullprompt | `sf-ryanyan/fullprompt` | 把一句话粗糙想法写成可直接复制的完整 AI 提示词，覆盖 AI 视频、图片、会说话的虚拟形象脚本与故事板。 |
+| My Prompt Library | `Homesteadnotepade/My-Prompt-Library` | My Prompt Library 是一个 AI 提示词库，核心是一个单文件 HTML 提示词生成器应用（My_Prompt_Generator_No_Delete.html），带搜索、分类、详情查看与复制按钮，内置 50 条图片与视频 starter 提示词。 |
+| 姿势提示词生成器 | `anhao/ai-pose-gallery-zh），原库` | 这条提示词能在 Muse 里建一个「姿势提示词生成器」，点一张火柴人姿势，分别写出 Seedance 视频、Kling 视频、FLUX 图片、Midjourney 图片四种格式的提示词，每种写清姿势、机位、身体朝向，一键复制。 |
+| Prompt Kit | `varun642002/prompt-kit` | 把团队的优质提示词收进一个可安装、可评审的共享斜杠命令库。 |
+| Promptkeep | `kontenlaris-studio/promptkeep` | 小巧私密的 Chrome 扩展，把常复用的 AI 提示词、片段、引言与页面笔记存进一个可搜索的本地库。 |
+| StyleKit | 官网 www.stylekit.top | StyleKit 是面向 AI 生成网页的设计风格库，提供 151+ 种精选风格，每种风格都附可直接复制的提示词、设计 tokens 与组件配方，可导出到 Tailwind、shadcn 与 AI 编码工具。 |
+| Tripo Prompt Skill | `sabdakan/tripo-prompt-skill` | 为 Tripo 生成 3D 模型提前备齐一切：输入图片规范、文生 3D 提示词、材质提示词与设置卡。 |
+| UI Prompt | 官网 uiprompt.art | UI Prompt 是一个 UI 风格提示词模板库，提供 70+ 种 UI 设计风格的完整提示词，每种风格附一个完整站点示例，复制整套提示词即可让 AI 生成对应风格的界面。 |
 
 ## token-optimization/（31个）
 
@@ -2845,4 +2880,4 @@
 
 ---
 
-*最后更新：2026-11-29（按仓库实际文件逐项核对；2026-11-29 猫猫说推，96 条一次推完后重生成）*
+*最后更新：2026-11-30（按仓库实际文件逐项核对；2026-11-30 ai-prompts 试点细分：148 条拆入 7 个新分类，4 条待定留原地，总数不变）*
