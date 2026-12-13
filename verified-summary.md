@@ -3,9 +3,9 @@
 > 本文件汇总所有链接已验证真实有效的 Skill，按分类排列。
 > 仅供快速查阅，详细内容见各分类对应 Markdown 文件。
 > 标注 ⚠️ 的条目为待确认（链接或许可未核实），见 uncertain-items.md；其余均已验证。
-> 共 2746 个正式条目（含 1 个待确认），另有 notes/ 2 个备忘文件不计入。
+> 共 2926 个正式条目（含 1 个待确认），另有 notes/ 2 个备忘文件不计入。
 
-## frontend-design/（328个）
+## frontend-design/（332个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -185,6 +185,8 @@
 | liquid-glass-recipes | `wave2234/liquid-glass-recipes` | CSS 玻璃拟态配方集：毛玻璃·磨砂玻璃·液态玻璃 |
 | Liquid Glass Skill | `wthompson8416-cmd/liquid-glass-skill` | 给 Web UI 加苹果“Liquid Glass”风格的玻璃：按钮、药丸、导航栏与面板，折射并模糊背后的内容。 |
 | Logo Design | `SmolnikovResearch/logo-design` | 它按光学网格规范制作 SVG 标志与图标变体，让 agent 输出可直接用的标志文件。 |
+| lottie-web | `airbnb/lottie-web` | 将 After Effects 动画转换为轻量化的 JSON 动画，在网页和移动应用中流畅播放。 |
+| lucian-uxui-prompt | `Seokwoooo/lucian-uxui` | 480 个免费开源的动画 UI 元素合集，新增 80 个组件后总数到 480：登录、支付、FAQ、AI 输入框、定价切换、Cookie 横幅、移动端导航、SaaS Hero 等全都有。 |
 | Mae Design Skills | `mae616/design-skills` | 包含 UI 设计、前端实现、创意编码、可访问性与可用性心理学等多个 Skill，适合从设计到实现的完整前端工作流。 |
 | Master Fibrous Sites | `fibrousop07-dev/master-fibrous-sites` | 它把一句业务需求变成完整网站，先调研参考、给出概念和配色，再按选定的方案搭建并打磨测试。 |
 | master-ui-skill | `shaikaakif/master-ui-skill` | 给 coding agent 的 UI 设计宪法与工程手册：三十节、十条不可协商原则、十个评审阶段与证据优先的工作流。 |
@@ -256,6 +258,7 @@
 | Stepdeck | `horaciochacon/stepdeck` | 用 stepdeck 搭建、校验并截图逐步展示的 HTML 演示文稿，幻灯片用声明式 JS 描述。 |
 | Stickman Studio AI New | `folaalimi16-cloud/stickman-studio-ai-new` | 离线优先的火柴人动画引擎，把文字变成动画视频，可供 Codex 与 Claude Code 调用。 |
 | Stop Oversharing | `erdemovali/stop-oversharing` | 防止内部工程信息、冗余界面填充词与 AI 写作痕迹泄露到面向用户的文案中。 |
+| street-drop | `Motionsites-AI/street-drop` | 给 Claude / Codex / Fable / Cursor 用的整站模板：一句话提示词，换掉 [BRAND]、塞自己的产品图，就出同款潮牌网店。 |
 | Stupid Enough | `fransiscus-xaverius/stupid-enough` | 它依据认知负荷等研究成果把复杂界面简化为低摩擦的流程与界面。 |
 | Style Sandbox | `leahsass/style-sandbox` | 它给正在开发的应用加一个悬浮样式面板，让开发者在真实页面上即时切换主题、字体和配色来试效果。 |
 | Superdesign skill | `superdesigndev/superdesign-skill` | 给 coding agent 的设计判断 skill，专治 AI 味界面；与已收录的 unslop、Hallmark 方向相近。 |
@@ -272,6 +275,7 @@
 | teka-raast | `mhmdsdqi87-cloud/TEKA_raast` | 面向波斯语与阿拉伯语优先的 RTL 工程技能组，含六个技能与规则检查器，帮 AI 开发把从右到左的界面做对。 |
 | theSVG | `glincker/thesvg` | 为 Agent 提供可检索的真实品牌与云服务 SVG 图标，适合避免模型临时瞎画品牌 Logo 与架构图标。 |
 | Thinkui Anti Slop | `Dionisselami/thinkui-anti-slop` | 它用四种状态与六项检查给 agent 做的界面做收尾验收，拦下看起来像成品、实则空洞的屏幕。 |
+| three-js | `mrdoob/three.js` | 网页端 3D 开发神器：让 Claude、Codex 通过代码构建三维场景、粒子特效和交互式动画。 |
 | ThreeUI | `MengTo/threeui` | 开源 React 3D / WebGL 组件与交互模板库，适合给网页加入 3D Hero、背景、按钮、图标和空间感动效，而不用从零手搓 Three.js。 |
 | Tools | `lorant-valaczka/tools` | Lóránt 总结的设计流程与实践规则，打包成任何人都能用的 Claude 技能。 |
 | Trazo | `nilsonfh/trazo` | 把动画交互式 SVG 图解、手绘架构图与 16:9 幻灯片做成单个自包含 HTML 文件。 |
@@ -388,11 +392,12 @@
 | Y2K Pop Poster | `koinu32/y2k-pop-poster` | 识别照片主体后，制作高饱和撞色描边、短文字、星芒与波点装饰组成的 Y2K 剪贴海报，提供干净印刷、标准 Y2K、重度复古三档质感。 |
 | ZONE Material Art | `joeyhu1108-maker/ZONE-Material-art` | 把照片与主题转译为原创材料艺术、浮雕与装置方案的 skill。 |
 
-## video-production/（231个）
+## video-production/（250个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | 3d-video-studio | `codewithsiddique-04/3d-video-studio` | 完全用代码（three.js）制作 3D 动画卡通竖版短片的 Claude Code Skill。 |
+| 90-second-ai-short-film-7-step-workflow | 官网 x.com | 从口述故事到成片的 90 秒 AI 短片全自动流程，共 7 步，每一步在原帖都写清楚了，日报给出的流程骨架如下： |
 | academic-video-scriptwriter | `koolkao/academic-video-scriptwriter` | 为学术与科普视频写观众能跟上的脚本：教学计划、TTS 可直接念的旁白与分镜，贴合研究内容。 |
 | Adshot | `TopoRush/adshot` | 把产品照片和简报转成带成本估算的分镜并渲染成短广告的技能与 Python 工具，估算可离线免费做。 |
 | Davinci Resolve Color Grading | `dhiraj-verhelm/agent-skills` | 在 DaVinci Resolve 里稳定并调色无人机/FPV 素材，含 Gyroflow 稳定与四级节点调色。 |
@@ -400,10 +405,12 @@
 | ai-anime-series | `10291124jcjc-dotcom/ai-anime-series` | 固定几个原创角色、一句话出一集的 AI 动画单元剧完整流程：角色设定、宫格故事板、视频提示词和成片检查脚本齐全。 |
 | ai-clipping-skill | `social-media-skills/ai-clipping-skill` | 用 AI 把长视频剪成短视频切片的 Skill。 |
 | AI Clips Skill | `seb47astian/ai-clips-skill` | IKIGAI 的 AI 短片流程（广告、reels、讲解）：概念简报、配音脚本、Higgsfield 配音与音频，再按场景生成。 |
+| ai-drama-storyboard | `aehyok/Skills` | AI 漫剧分镜运镜开源 Skill：整理了几十种漫剧常用分镜和镜头场景，把故事丢给 Agent，它帮你选景别、运镜并写视频提示词。 |
 | AI Image Generation | `Samuraigpt/generative-media-skills` | AI 图像生成与编辑 skill，支持多种主流模型。 |
 | ai-manju-skills | `zhanghao123vip/ai-manju-skills` | 21 个题材的 AI 漫剧全流程模板：一句故事点子就能得到企划案、资产图提示词、分集剧本、分镜图与视频提示词。 |
 | AI Music | `hesreallyhim/awesome-claude-code` | 通过 CLI 生成 AI 音乐，集成 Google Lyria 3 等模型。 |
 | AI Ranking Shorts | `nicoskool/ai-ranking-shorts` | 把 Tella 里原始的对镜口播录像剪成成品 9:16 短视频，剪掉重录与静音并配上动画视觉。 |
+| ai-shortfilm-prompts | `jnMetaCode/ai-shortfilm-prompts` | Claude Code Skill，把一个点子变成 Sora、Kling、Veo、Seedance 通用的视频提示词。 |
 | ai-trends-motion-graphics-skill | `LexroAI/ai-trends-motion-graphics-skill` | 给无脸 AI 教程视频加高级动态图形的 Claude Code Skill，用 Remotion 把动画写成代码并在本地渲染成片。 |
 | AI Video Editor | `Liamrjohnston/ai-video-editor` | 用 Claude Code 剪辑对镜头的 Reels。 |
 | AI Video Generation | 官网 inference.sh | 通过 inference.sh CLI 生成 AI 视频，支持 Google Veo、Seedance 2.0、HappyHorse、Wan、Grok 等 40+ 模型。 |
@@ -417,15 +424,18 @@
 | aria | `Abhinav-murugan1/Aria` | 让 agent 从代码做出带真人感配音的成片：情绪标签配音、逐词字幕、React+TypeScript 写成的动效与 3D 场景，渲染前自动质检。 |
 | ass-oped-karaoke | `Carinoasd/ass-oped-karaoke` | 用 Aegisub kara-templater 做动画 OP/ED 卡拉OK特效字幕的技能，含逐词时间、特效同步与渲染验证。 |
 | Audio Beat Master | `SmolnikovResearch/audio-beat-master` | 它合成节拍网格并把音频标准化到 -16 LUFS，让 agent 输出响度一致的音频。 |
+| autoclip | `zhouxiaoka/autoclip` | 开源 OpusClip 平替：本地优先的 AI 剪辑工具 + MCP 服务器，零订阅。 |
 | AutoRecording | `OrrrGE/autoRecording` | 用一个 Python 分镜文件把 Web 应用录制成精致的演示视频，旁白语言与引擎均可自选。 |
 | awk-studio | `aiwalakapil/awk-studio` | 为视频创作者准备的 Claude Code Skill 包，用说话的方式剪视频，含自动剪切、字幕、音效、音频母带与多平台导出。 |
 | Banner Loop | `opskill/banner-loop` | 用 Blender 场景制作或修复 32:9 无缝循环主视觉横幅视频，中央留暗色平静区放 HTML 标题。 |
+| baocut | `JimLiu/baocut` | 开源 AI 视频剪辑 Agent，带可编辑时间轴：一键转写、翻译、配音、剪辑和加动效，把零散素材串成片。 |
 | Beat Motion Graphics | `cccphoenix/beat-motion-graphics` | 纯靠代码生成节拍同步的录音棚风格动态图形短视频，无需素材、剪辑软件与第三方 Python 依赖。 |
 | Blender Animation Skill | `i-smiling-buddha/blender-animation-skill` | 它把 138 个 Blender 技能融合成一个智能体技能，覆盖从建模到动画的完整 Blender 制作流程。 |
 | Blocky Horror Shorts | `Zubairxuba/blocky-horror-shorts` | 把故事创意变成成品竖屏恐怖短片，全程只用 Claude Code、Blender 与免费本地工具。 |
 | broll-finder-skill | `axel0806/broll-finder-SKILL` | 让编程 agent 找并下载可直接剪辑的 b-roll 空镜：1080p 成片素材，按人、事件与场景搜。 |
 | Business Video Skills | `viewgum/business-video-skills` | 为小企业准备的短视频计划：12 个智能体技能，把业务描述变成短视频创意。 |
 | cangshu-koubo-video-skills | `QQTangBa/cangshu-koubo-video-skills` | 两个给 macOS 的中文口播剪辑 skill：剪口误停顿出 9:16 无动效成片，或出带手写 Remotion 动效的 3:4 成片，全程本机工具。 |
+| chaojifeng-video-design | `mileson/chaojifeng-video-design` | 超级峰的视频设计方法论 Skill：面向 AI Agent 的视频主线、分镜、声画节奏、制作与交付验收，从选题主线到分镜、声画节奏再到交付验收标准一整套，适合把“做视频”当成有验收标准的工程来管。 |
 | Character Reveal Trailer | `nuonuo005/character-reveal-trailer` | 把角色插画、头像、三视图或文字设定变成 15 秒、12 个镜头、60fps 的高能 2.5D 角色揭晓预告片。 |
 | cinematic-skill | `Moh4696/cinematic-skill` | 让 coding agent 用代码拍出带旁白的电影感短片：写剧本、录旁白、找图、一个连续镜头讲完一个故事。 |
 | Claude AI Videos Skills | `helenmand/claude-ai-videos-skills` | 脚本进、9:16 reel 出：ElevenLabs 配音带精确词级时间、字幕、纸质蓝图纸场景、音效与片头。 |
@@ -449,6 +459,7 @@
 | code-video-scene-tool-picker | `jenny-gecglr/code-video-scene-tool-picker` | 按场景给代码动画选最简单的工具：数字图表走 HyperFrames、公式走 Manim、粒子爆炸走 PixiJS 的 Skill。 |
 | Coded Video | `necromancer124/coded-video` | 它让 agent 把解说视频写成代码并逐帧渲染成 MP4。 |
 | comfyui-reavideobreakdown | `benjiyaya/ComfyUI-ReaVideoBreakdown` | ComfyUI 自定义节点：导入参考视频，自动识别镜头切换、实测运镜（光流测平移/变焦、区分固定/平滑/手持），再用 ComfyUI 原生 VLM 文本编码器逐镜头生成视频提示词，复刻爆款不用一帧帧暂停。 |
+| concat-open-source-video-editor | `jub0t/Concat` | 免费、无水印、不用登录的开源剪辑软件：自动字幕、人声分离、抠图、配音都在本地跑，Windows/Mac/Linux/安卓都有。 |
 | course-video-skill | `aleksanderstevens191-sudo/course-video-skill` | 把自己的课程资料变成带旁白、字幕、图表与测验的动画学习视频，每个数字都对照讲义核对。 |
 | cy-edit-skills | `chenyipier-ui/cy-edit-skills` | 来自实战剪辑团队的内容精剪 skill：让 AI 读完素材、判断取舍、剪后复查，再交付带可编辑字幕与标题、可导入剪映的 FCPXML 工程文件。 |
 | Dakie Clips | `raycreatesbuzzness-dakie/dakie-clips` | 把 GTA 6 直播流剪成五条竖屏短视频并配好标题，供发布到各短视频平台。 |
@@ -462,6 +473,7 @@
 | drama-commerce | `gaoxu470638184/drama-commerce` | 从一句商品描述跑到可投放竖屏成片的短剧带货 Agent Skill，含钩子公式库、分镜规范与交付自检。 |
 | Edit Master Skill | `Dani-Devlop/edit-master-skill` | 任何 AI agent 都能用的通用病毒视频剪辑技能。 |
 | editatlas-skills | `EditAtlas/skills` | 让 Claude 等 agent 用 EditAtlas 做真正的视频剪辑工作：剪辑技巧库、成片模板、视觉风格和音效，附可编辑导出。 |
+| editkin | `Hao0321/Editkin` | 本地优先的免费 AI 剪辑工具：接入 Agent（Codex、Claude Code 等，经 MCP）后能分析素材、定剪辑方案、自动剪辑和导出，AI 的每步操作拆成结构化指令摊在时间轴上、随时能改，不搞黑箱。 |
 | EditorOS | `jay0913/EditorOS` | 分析素材并执导电影感与社交剪辑、婚礼片、访谈、动态图形与调色的专业视频剪辑 Skill。 |
 | editroom | `robbietilton/Editroom` | 免费开源的 Mac 视频剪辑软件，整个应用只有 23 MB（官网标称；GitHub DMG 约 11.7 MB），4K 素材从剪辑到导出都是实时，不用等代理文件。 |
 | effectcraft-motion-skills | `kasfulk/effectcraft-motion-skills` | 把 JSON 规格转成 9:16 竖版动效视频 MP4（或 3:4/4:5/1:1 轮播图 PNG）的 skill：校验场景、建项目、生成 contact sheet 再渲染。 |
@@ -473,6 +485,7 @@
 | fullcut-studio | `sf-ryanyan/fullcut-studio` | 自动剪辑 skill：给它一文件夹原始素材，拿回剪好的成片与一份可以改的剪辑清单，面向 Claude 与其他 coding agent。 |
 | fullgrade | `sf-ryanyan/fullgrade` | 视频自动灯光与色彩校正 skill：把调色流程交给 Claude，一键给成片做光线与色彩修正。 |
 | FY Code Animation | `FYZB2020/dsh-fy-code-animation` | FY Code Animation 是一个 DeepSeek Harness 插件，把中文文案变成成品 MP4，用的不是时间轴、而是代码：Agent 写 HTML/Canvas 动画，再逐帧渲染出来，不用 GPU、不用月费、不用按帧付费，每一帧都是在你自己机器上跑出来的。 |
+| ghosthack-vocal-phrases | 官网 www.ghosthack.de | Ghosthack 免费放出的ボーカルサンプル集：21 种人声短句、共 58 个文件，干声（未加工）和氛围处理版都有，给乐曲加幻想感的空间与存在感，做视频配乐能用上。 |
 | gifcensor | `miguel-vila/gifcensor` | 遮住 GIF 录屏里的隐私区域并检查遮挡是否全程有效的技能，含把 GIF 转成视觉模型可精确读取的图片的脚本。 |
 | GitHub Daily Radar Skill | `l22000011/github-daily-radar-skill` | 自动把 GitHub 每日与每周热榜做成 9:16 竖屏科技短视频。 |
 | google-flow-video-image-generator | `jenny-gecglr/google-flow-video-image-generator` | 驱动已登录 Chrome 的 Google Flow，按提示词文件批量生成带编号的 4K 图片与 1080p 视频并核查缺漏的 Skill。 |
@@ -487,6 +500,7 @@
 | GTA 6 Shorts | `saracen66/gta6-shorts` | 全自动 GTA VI 直播切片器：从 Twitch、Kick、YouTube 直播里找最搞笑的片段并剪成短视频。 |
 | Gta6 Stream Clipper | `jutsuhq/gta6-stream-clipper` | 它把 GTA 6 直播录像切成符合平台规则的竖屏短视频，并逐条检查剪辑是否符合 Rockstar 和平台的发布规范。 |
 | h3-colab-studio | `Rea1Felix/H3-colab-studio` | MiniMax H3 口播转视频工作室的 agent skill 与插件：把多镜头故事桥接到 Google Colab G4（ComfyUI）渲染，队列与提示词草稿常驻可控。 |
+| h3-ncnn-vulkan | `nihui/h3-ncnn-vulkan` | nihui 出的 MiniMax H3 ncnn Vulkan 推理版本：最低 4GB 内存 + 6GB 显存就能在本地跑非量化版 MiniMax H3，同时生成视频和立体声音频。 |
 | higgs-remake-skills | `xwen111/higgs-remake-skills` | 学习高质量 AI 社媒视频的设计与复刻流程：用自己的 AIGC 素材做动效、包装、合成与剪辑。 |
 | HyperFrames | `heygen-com/hyperframes` | 面向 AI Coding Agent 的开源视频渲染框架。 |
 | Hyproai Oss | `adhimiw/hyproai-oss` | 面向印度语言创作者的开源 AI 视频编辑器，从零实现 HyproAI 的核心想法。 |
@@ -495,6 +509,7 @@
 | invokard-studio-local | `Octonove/invokard-studio-local` | 完全在本地用代码制作短视频的 Skill，用自己的照片、片段、配音与音乐生成带逐词字幕的 Reels/Shorts。 |
 | Kamkmstack | `kamkmgamer/kamkmstack` | 根据一局棋的 PGN 棋谱制作精致的棋局复盘视频。 |
 | kitto | 官网 kitto-stream.com | 为 YouTube 与 Twitch 直播提供评论显示、时钟、歌单、轮盘等 10 种免费工具，全部在 OBS 的 Dock 里操作，无需离开 OBS。 |
+| lemo-opuscar | `lemomo-ai/lemo-opuscar` | 给 Claude Code 用的电影风格工具箱：99 种现成电影感画风，水彩、浮世绘、桌面卡片穿梭都在内，全用代码实现，每种风格都是一套风格配方，可以直接用、也可以自己加新风格。 |
 | lesson-video-producer-skill | `chuonglife/lesson-video-producer-skill` | 把课程幻灯片变成带本地 TTS 旁白的 1080p 教学视频：每张卡片逐字配音、逐帧动画。 |
 | 炼云视频 Lianyun Video Skill | `larry-xue/lianyun-video-skill` | 面向 Claude Code、Codex、豆包、Trae 等 Agent 的中文知识视频 packed skill。 |
 | Lightningemperor | `lucidmach/lightningemperor` | 在终端、Blender 或通过 AI 助手，把 CG 合成到实拍演员身后。 |
@@ -504,6 +519,7 @@
 | long-form-breakdown | `orgrowth/long-form-breakdown` | 把 raw 长视频变成给剪辑师的详细简报：逐条标注保留或剪掉、配参考截图与图文。 |
 | Mallss Typograph | `ItsMeMal/mallss-typograph` | Mallss Typograph 是以音频驱动的动效设计技能库：按音乐、人声或其他声音剪辑画面，做 PMV 视频、歌词风剪辑与动效字体、音频驱动的动态图形，含一条端到端的创意制作流。 |
 | Manim Skill | `Yusuke710/manim-skill` | 让 Claude Code 等 Coding Agent 自动完成 Manim 视频的规划、Python 编码、渲染与迭代，适合制作 3Blue1Brown 风格的程序化动画。 |
+| mg-styles-15 | `Vincentwei1021/mg-styles-15` | 收录 15 种由 Claude 通过代码实现的 MG 动画风格，每种都有成片、完整提示词和源代码，可以直接抄作业。 |
 | Minimax H3 Agent Skills | `hiuuu/minimax-h3-agent-skills` | 面向 MiniMax H3 视频与音频生成的模块化生产级 skill 套件，覆盖多种文生、图生视频模式。 |
 | MoneyPrinterTurbo | `harry0703/MoneyPrinterTurbo` | 输入主题或关键词，AI 大模型 + 自动化工作流一键生成高清短视频，自带文案、素材、配音、字幕。 |
 | VideoZero Motion Canvas Skills | `VideoZero/skills` | 一套面向 Agent 的 Motion Canvas 视频生成 Skills。 |
@@ -512,9 +528,12 @@
 | Motion Graphics | `Shk2005/motion-graphics` | 规划、编写并渲染动态图形与 4K 产品动画，无需 AI 视频生成器。 |
 | Motion Playbook | `mindburnlabs/motion-playbook` | 用无头 Blender 脚本为代码绘制的影片制作吉祥物服装、道具与简单角色。 |
 | Motion Preflight Qa | `Shk2005/motion-preflight-qa` | 为 AI 生成的动态图形做八道播出与社交平台质检，并做响度母带处理后交付。 |
+| Motion Prompt | `showheyohtaki/motion-prompt` | 日本开发者开源的 Motion Prompt，把 240 个电影级运镜、动效和摄影风格做成了可视化动态词典，打开网页就能看效果、抄提示词，治“叫不出镜头名字”。 |
 | motion-studio | `thomasmillercarr/motion-studio` | 做不像 AI 生成的动态设计影片的 Skill：先调研真实参考、给三个方向备选，再动手制作。 |
 | motionsnip-studio | `jishanpathan7/motionsnip-studio` | 用代码做动态图形并在本地播放器里看渲染、改细节的 MotionSnip Studio Skill。 |
 | Motovlog Editing Skill | `Shankarman/motovlog-editing-skill` | 按 nepShoot 风格规划与剪辑摩托车骑行视频，覆盖长短视频模板与竖屏概览。 |
+| muse-video-prompt-skill | `masonmosen/muse-video-prompt-skill` | 专为 Muse 内置视频生成做的提示词工程 Skill：六段式提示词模板，提示词、生成、抽帧检查都走它。 |
+| muse-video-skill | `LuoJiangYong/muse-video-skill` | 视频创作虚拟剧组引擎：创意 → 剧本/分镜/美术/提示词 → 模型调用指令，38 个案例技法库 × 导演/编剧/摄影/美术/特效/声音六角色协作 × 全流程质量门，产出直连下游视频模型，适配任何 AI Agent。 |
 | narrative-motion | `devanasolver/narrative-motion` | 用免费工具制作 Narrative Motion 风格解说视频的 AI Agent Skill，提供 5 种版式、配音剪辑与 Remotion 代码套件。 |
 | Neobrutalist Reels Edit | `EmirhanYAZICI/neobrutalist-reels-edit` | 它把原始素材加旁白按新粗野主义设计系统剪成 1080x1920 的竖屏成片。 |
 | Neon Space Explainer | `swarnasis154299/neon-space-explainer` | 用一句话提示词制作霓虹扁平矢量风的竖屏「假如会怎样？」科学/太空解说短视频。 |
@@ -522,6 +541,7 @@
 | Newgen Video Editor | `jeromemultitude-design/newgen-video-editor` | 在 Adobe After Effects 里实现迪士尼 12 条动画原则。 |
 | nocodehack-roblox-engine | `nocodehack/nocodehack-roblox-engine` | 一句话生成 Roblox 风格动画 Shorts 的 Claude Code Skill，故事、动画、镜头与音效一次齐全。 |
 | Oleg Motion | `bonchuk/oleg-motion` | 把静态图片变成精致的动态画面：循环横幅、动画广告、故事与类动态照片短片（MP4/WebM/GIF）。 |
+| omniailab-ai-director | `tomatoparkdao/omniailab-ai-director` | 开源 AI 导演 Skill，按导演流程拆剧本、设计分镜运镜、规划灯光走位、生成首帧和视频提示词，还带 20 位导演风格预设。 |
 | Oneshot3d | `amarashaff/oneshot3d` | 做「如果会怎样」主题的 3D 讲解视频 9:16：一个连续 ONE SHOT 镜头、一个 3D 世界、一条相机 spline。 |
 | OneTake | `feitangyuan/onetake` | 面向 Claude Code / Codex 的产品视频制作 Skill。 |
 | OpenMontage | `calesthio/OpenMontage` | AI 驱动的影像/视频自动化编排项目 |
@@ -555,6 +575,7 @@
 | Remotion Clone Video | `crafter-station/remotion-clone-video` | 面向 Claude Code、Cursor、Codex、Gemini CLI 等 Agent 的视频重建 Skill。 |
 | Remotion Marketing Video Skill | `xsourabhsharma/remotion-marketing-video-skill` | 面向 Agent 的 Remotion 营销视频工作流，用 React 与代码动画制作 SaaS Promo、产品 Demo、UI Walkthrough、社交广告、解释视频和 motion graphics。 |
 | Remotion Video Skill | `vLX42/remotion-video-skill` | 面向 Claude Code、GitHub Copilot 等 AI Coding Agent 的 Remotion Skill。 |
+| remotion | `remotion-dev/remotion` | 利用 React 代码制作视频：支持动态字幕、镜头转场、数据可视化和程序化动画，最终渲染为 MP4 成片。 |
 | revideo | `kyrieove/revideo` | 参考视频翻拍工具包：先分析参考成片、建事件表，再用新素材翻拍、复核验收。 |
 | roxy-plugin | `ctrl-cheeb-del/roxy-plugin` | 让 agent 在一台装好 ffmpeg、Remotion 与无头 Chrome 的机器上剪视频：写好剪辑命令就能跑。 |
 | SaaS Edit | `withloverico/saas-edit` | 用 Remotion 把产品演示做成动态设计宣传视频，供放在落地页与发布帖里。 |
@@ -606,6 +627,7 @@
 | video-render-qa-gate | `erencalik/video-render-qa-gate-claude` | 在共享低内存机器上防挂死的视频渲染 skill，交付前自动做质量检查。 |
 | Video Shotcraft | `Vincentwei1021/video-shotcraft` | 把 Claude Code 或 Codex 变成动态设计工作室：输入产品，自动完成分镜、动画、音效设计，生成电影级宣传/营销/发布/演示视频。 |
 | Video Studio Starter | `Blaise-Muhune/video-studio-starter` | 新视频的创意指导：把需求变成已批准的 BRIEF.md、三个打分钩子、耳听为先的脚本与带时间戳的 SHOTBOOK.md。 |
+| video-use | `browser-use/video-use` | browser-use 出的视频剪辑 Skill：把拍好的原始视频放进文件夹，告诉 Codex 想要的效果，AI 分析素材、识别语音、整理时间轴，完成删废话、筛素材、调剪辑节奏、加字幕、处理音频、检查剪辑问题并导出成片。 |
 | Video Vip Pro | `leminhhieu0707/video-vip-pro` | 一次调用完成口播与销售视频的高级剪辑：转录、剪坏镜头、加字幕，适配各行各业与品牌主色。 |
 | videomd | `videomd/videomd` | VIDEO.md 开放格式：把视频按层拆解成模型可读的文档，每个 skill 配 SKILL.md、每段视频配 VIDEO.md。 |
 | vintage-documentary | `kairo-labs-ai/vintage-documentary` | 把旁白音频、脚本与真实档案照片做成复古证据板风格纪录片 MP4：打字机标签、红笔批注、印章与故障标题俱全。 |
@@ -622,9 +644,10 @@
 | Youtube Operator | `mavrin-xv/youtube-operator` | 为 AI 助手打理 YouTube 频道的业务端，从选题、标题缩略图到脚本与发布复盘。 |
 | youtube-shorts-automation | `asjadfar/youtube-shorts-automation` | 从选题到上传复盘全程自动化的 YouTube Shorts 制作 Skill，为儿童学习频道一次跑通 60 秒课程短片。 |
 | Yt Film | `ma7pc27/yt-film` | 用 yt-film Python 引擎制作长篇旁白式 YouTube 纪录片或讲解视频。 |
+| zhemepai-camera-motion-dictionary | `FANzR-arch/zhemepai` | 作者自研的免费开源 AI 运镜词典「哲么拍」：收录 105 个常用镜头（景别 / 机位 / 焦距 / 运镜 / 景深 / 构图），点开看动态效果和适用场景，提示词一键复制；不知道选什么镜头时可以按“孤独”“压迫”等 16 种感觉搜整套镜头组合；内置网页 3D 导演台，摆人物和机位、查看相机轨迹，导出参考视频给 AI。 |
 | zobvia | `zobaerio/zobvia` | 看一段视频学会它的剪辑风格、再把 SRT 转成同风格成片的 Claude Skill。 |
 
-## creative-visual/（79个）
+## creative-visual/（82个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -633,6 +656,7 @@
 | ai-image-variation | `Chans-gh/AI-Image-Variation` | 把一句需求或一张参考图变成一组主体一致的图片变体：Grid 一次成板与 Sequence 逐帧生成的中文双 Skill。 |
 | anatomy-threejs | `Theblackcat98/anatomy-threejs` | 把 Ryan 的 anatomy SVG Skill 改写成 Three.js 实时 3D 的 Agent Skill，用六阶段模块化流程与自动校验搭建可解释技术装置的立体图。 |
 | Anatomy | `wheresryan22/anatomy` | 把一个想法做成能动的等距插图来解释：真实机器和复杂系统的精细 SVG / WebGL / 3D 互动图。 |
+| anidoodle | `alexgreensh/anidoodle` | 通过纯代码生成手绘插画、涂鸦、循环动画和创意短片，让 AI 做出更有手工质感的作品。 |
 | animated-gif-skill | `chezhenkie/animated-gif-skill` | 把 ASCII 帧、图片文件夹或 SVG/HTML 动画变成一只 GIF 的技能，调色板、时序与校验由共享核心统一处理。 |
 | Answer me with HTML | `QingYunA/answer-me-with-html` | 用一页能读的 HTML 回答复杂问题，配图表解；中英双语 README。 |
 | bio-mechanism-figures | `molbird/bio-mechanism-figures` | 生成、修订并科学核查生物分子与细胞机制插图的 Skill：来源可溯、配图可复核。 |
@@ -674,11 +698,13 @@
 | Mangakit | `SihoChoii/mangakit` | 给漫画章节做分镜：把剧本变成带稳定页码与分格编号的粗排章节，依次排布分格、焦点、视线、对话、揭示与转场。 |
 | Manim Skill | `logan-gatlin/manim-skill` | 用 Manim Community 渲染讲解动画与静态图解。 |
 | Mascot Engineering | `itsdidibyte/mascot-engineering` | 它把 2D 吉祥物形象按实测数据转成 3D 模型，让 Claude Code 配合 Blender 完成可验证的建模流程。 |
+| mcp-for-blender | `ahujasid/mcp-for-blender` | 让 AI Agent 直接操控 Blender 的社区插件：通过自然语言完成 3D 建模、材质调整、灯光布置和场景搭建，支持任何 LLM。 |
 | motionproof | `producoestiagopaulino-source/motionproof` | 把动态视频变成可度量、可验收成片的 Agent Skill，用 DOM 与像素关卡校验可读性、对比度与安全区，而非凭形容词。 |
 | nano-banana-pro-skill | `gustavo-henriq/nano-banana-pro-skill` | 通过自己的 Gemini 网页会话调用 Nano Banana Pro 生成与编辑图片，agent 写提示词、看结果再迭代。 |
 | painter-skill | `ninjasweb/painter-skill` | pAInter：用代码作画的 agent skill，以 WebGPU 笔触、颜料混合与绘画习作画出场景，还能导出动画 MP4。 |
 | Paper Brush | `hanlianlu/paper-brush` | 它让 Claude 用代码画出扁平剪纸风格的插画，人物、头像、场景和横幅都能按统一风格生成。 |
 | paper-roadbook | `aprillllllw/paper-roadbook` | 把一趟旅行做成可旋转的 3D 纸雕路书交互网页的 AI Skill。 |
+| papercraft | `xikhar/papercraft` | 专门制作立体纸艺风格的 Agent Skill：支持纸张折叠、展开动画、交互式场景和纸艺小游戏。 |
 | Particle Motifs | `jhuang00/particle-motifs` | 它把一个概念或符号变成由成千上万个粒子组成的网页动态艺术，用 WebGL 实时渲染呈现。 |
 | Create Photo Flipbook UI | `HaichaoLihc/create-photo-flipbook-ui` | Codex skill，将拍摄的照片转换成具有表达力的 photobooks（相册），使用自带的 **2D Book** runtime（bundled runtime）。 |
 | Pixel Cat | `pyros-projects/pixel-cat` | 把图片、GIF、视频或精灵表转成像素画，可做动画、本地修图或配乐像素短片。 |
@@ -708,14 +734,16 @@
 | Wish Site | `ashishbhoure/wish-site` | 几分钟内为亲友制作一座可爱、带动画、适合手机的庆祝网站，可自选主题、角色与照片。 |
 | zazzy-skills | `zazzygfx/zazzy-skills` | 把自己的设计动起来的 Skill：在 Figma 里做故事板，再做成发布影片或讲解视频。 |
 
-## design-tools/（61个）
+## design-tools/（75个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | 60fps | 官网 60fps.design | 60fps 是一个 UI/UX 动效灵感站，收录 2,140+ 个一流 App 的界面动效细节（启动动画、卡片动效、手势交互等），可按动效类型与 App 筛选，每周更新，适合给界面动效找参考。 |
 | AI 姿势参考图库（中文版） | `anhao/ai-pose-gallery-zh` | AI 姿势参考图库（中文版）是原站三大 AI 绘画参考图库（姿势、服装、人像）的中文版三合一合集，共 6,162 条全中文参考数据、12,022 张本地高清图，另有在线演示与 ComfyUI 原生插件。 |
 | Archify | `tt-a1i/archify` | 把任何想法、计划或代码库变成漂亮的交互式架构图。 |
+| artbyha 免费笔刷包 | 官网 artbyha.gumroad.com | AAA 游戏概念画师 artbyha_（Himesh Anand）放出的免费笔刷包：Hardsurface BrushPack 专业版，Photoshop、Clip Studio Paint、Procreate 都能用，X 原帖 4500+ 赞、2100+ 收藏，下载链接在作者 X 主页简介（Gumroad）。 |
 | aws-architecture-draw | `petervan92/aws-architecture-draw` | Claude skill：按 AWS 官方架构图标规范与指引画 AWS 架构图，用官方图标集，也能当普通 CLI 用。 |
+| baoyu-comic | `Aston1690/baoyu-comic` | 把文章、教程转化成一套完整的知识漫画：从内容分析、角色设定、故事编排、漫画分镜，到调用生图工具逐页生成图片，都有一套完整的工作流程。 |
 | Behance Original Images | `wspddas-source/behance-original-images` | 让 Codex 从 Behance 作品页批量下载最高质量的原始图片并校验文件完整性。 |
 | Better Design | `marvkr/better-design` | 给 Coding Agent 补上一层可检索、可执行、可复查的设计上下文。 |
 | cad-parts | `ColinE0/cad-parts` | 用自然语言或图纸描述零件、得到可 3D 打印的 CadQuery 模型与 STL/STEP 文件的技能。 |
@@ -729,6 +757,7 @@
 | easy-brand | `rufatalv/easy-brand` | 把现有网站或应用的视觉识别反向工程成有据可依的品牌系统：设计 token、规范、语气与营销模板。 |
 | Emil Kowalski Skills | `emilkowalski/skills` | 一套给设计师和工程师用的 Agent Skills，重点解决 AI 做 UI 时常见的动效审美、节奏、缓动、交互细节和界面质感问题。 |
 | Excalidraw Explainers | `amrtawfik160/excalidraw-explainers` | 制作无需旁人讲解也能看懂的可编辑 Excalidraw 图解，讲清每个细节又不堆无关信息。 |
+| excalidraw | `excalidraw/excalidraw` | 手绘风格的开源白板工具，适合快速绘制动画分镜、场景草图和故事流程图。 |
 | Faithful | `appadmin-oss/faithful` | Faithful 证明做出来的东西跟设计稿一致，面向编码 Agent、设计 Agent 与审阅工作的所有人：设计是一份规格，里面的每个颜色、尺寸、圆角、文案与状态都是定好的，而大多数“跟设计稿对得上吗”的检查，要么是人眯着眼对两张截图，要么是 Agent 说它试过了。 |
 | FigCraft Skills | `design4pro/figcraft-skills` | FigCraft Skills 是给 Codex 用的技能组，对接开源界面设计应用 FigCraft：建文档、排版面、搭设计系统、做原型、做开发交接，共五个技能。 |
 | Fine Print | `jainulabudeenm/fine-print` | 它在 Figma 组件交给工程师之前审查属性名、绑定和变量，确认组件契约能被人和机器同时读懂。 |
@@ -742,6 +771,7 @@
 | Herocn | `sagarkemble/herocn` | 把 shadcn/ui 组件重制为 HeroUI v3 风格，并以 shadcn 注册表形式供项目直接引入使用。 |
 | horizonx-ui-library | 官网 horizonx.so | 给 vibe coder 的高级 UI 与代码库，内含 1000+ 自研产品与精选开源库，涵盖 UI 套件、组件、Figma 文件、3D 资产、纹理、Shader、Mockup 与动效，可在浏览器里改色、调 Shader、搭 Mockup 再导出。 |
 | Hue | `dominikmartn/hue` | 一个用于生成设计语言 Skill 的 meta-skill，可根据截图、品牌或描述，把字体、颜色、间距、组件和动效规则整理成可复用约束。 |
+| ibispaint-custom-brushes-bun-artist | 官网 x.com | 手机画画党福利：作者从零做的 ibisPaint 自制笔刷，免费用。 |
 | Icon System | `SkillMedev/skills` | 用于建立统一图标语言与导出规范，避免项目中的图标风格、尺寸、描边和圆角各说各话。 |
 | Iconly | 官网 iconly.design | Iconly 是一个图标灵感库，按真实 App、游戏与网站整理图标设计，可浏览各家产品的图标样式，给图标设计找参考。 |
 | image-to-editable-pptx-skill | `Jiale077/image-to-editable-pptx-skill` | 把 JPG、PNG、PPT 截图与 AI 生图重建成可编辑 PowerPoint 的 Skill，打开就能改标题、移卡片、调颜色。 |
@@ -753,13 +783,21 @@
 | Landdding | 官网 landdding.com | Landdding 是一个灵感类网站设计画廊，每日、每周更新收录的优秀网站设计，可按设计与 AI 分类浏览，也可投稿自己的作品。 |
 | lesson-slide-designer-skill | `chuonglife/lesson-slide-designer-skill` | 把一节课变成教学幻灯片：16:9 的 PowerPoint，配图标、原生图表与讲稿。 |
 | letsrendering | `tianyearch2026/letsrendering` | 给坚持古典建筑的建筑师与小团队的渲染 skill：把空间想法变成清晰可评审的效果图。 |
+| mermaid-live-editor | 官网 mermaid.live | Mermaid 官方在线编辑器：会议纪要、方案、流程丢给 AI，出的是能随时改的图表代码，不是改不了的图片。 |
 | MetalForge | 官网 metalforge.xyz | 面向 SwiftUI 与 React Native 的浏览器 Shader 可视化编辑器。 |
 | Modulify 免费模板 | 官网 modulify.ai | Modulify 免费模板库提供一批可直接克隆的生产级网站模板，覆盖 SaaS、作品集、电商、博客、餐厅等类型，预览后可克隆进自己的 Modulify 面板再改。 |
+| motionin | 官网 motionin.design | 高级交互网页区块灵感库：收录带物理动效、跟随光标响应的网页区块，每个区块附可复制的提示词，粘进 AI 模型就能出同款，专治“网页一股 AI 味、太静态”。 |
+| obsidianui | `Atharvsinh-codez/ObsidianUI` | 免费开源动效组件库：30+ 个 React 动画组件、区块和落地页模板，自带给 AI 编程助手用的提示词和 MCP。 |
+| open-design | `nexu-io/open-design` | 本地优先的开源 AI 设计工作室：支持动画、网页、应用原型、图片、视频和演示文稿制作。 |
+| open-slideshow | `appeeky/open-slideshow` | 免费开源工具，让 Claude、Codex 等编程助手做 TikTok 幻灯片和 Instagram 轮播图：给 Agent 一个主题与品牌背景，它写出轮播文案，open-slideshow 在本地渲染并逐张检查。 |
 | panache | `SXP-Simon/Panache` | TXT、Word、PDF 都能转成手写效果，公式、表格、电路图也行，可自定义字体、墨水颜色、纸张模板，还能写到你上传的纸张照片上。 |
 | pixso-to-figma-agent | `futuredb/pixso-to-figma-agent` | 规划并检查 Pixso 到 Figma 的迁移：先单帧验证可编辑文字、图层结构与特效，再决定怎么搬。 |
 | powerpoint-agent-skills | `geekfujiwara/powerpoint-agent-skills` | 给 PowerPoint Copilot（智能体模式）用的 skill 合集：统一主题与强调色、把文字改成好懂的图解、减少重复编辑，日英双语。 |
 | psx-trees | 官网 gravyassets.itch.io | 27 个复古 PS1 风低多边形树木植被，森林、沼泽、雪地、恐怖地图都能用，itch.io 免费领。 |
+| quaternius | 官网 quaternius.com | 免费低多边形 3D 素材库：数百个免费低多边形 3D 模型，CC0 协议，直接去官网免费拿。 |
+| real-esrgan | `xinntao/Real-ESRGAN` | 经典的 AI 超分辨率修复工具：让模糊、低分辨率的图片和视频重新变得清晰，支持动漫画质增强。 |
 | Recent | 官网 recent.design | Recent 是一个每日精选的设计灵感站，前身为 Godly，收录网站、界面、品牌、动效等方向的优秀设计作品，带动态缩略图预览，可按媒介与行业筛选，免费浏览。 |
+| rembg | `danielgatis/rembg` | 开源 AI 抠图神器：自动移除图片背景，支持本地运行和批量处理，制作动画素材非常方便。 |
 | rob-janoff-design | `carrapido/rob-janoff-design` | 按 Rob Janoff（苹果 Logo 设计者）的方法做 Logo、图标和字母徽标的 agent skill：先做功课、抽象造型、给三版单色 SVG 方案等客户选，再按黄金比例落曲线。 |
 | santorini-low-poly-pack | 官网 tsartsaris.gr | 177 个圣托里尼低多边形 3D 模型：25 种建筑（每栋 6 个建造阶段）加 27 个场景道具，支持 Blender、FBX、Unity，CC BY 4.0，署名即可商用。 |
 | scientific-plots | `christopherbarbarie/Scientific-Plots` | 给 matplotlib 换上论文级默认样式、并附一套作图规则的技能，让科学图表干净、清晰、拿得出手。 |
@@ -769,10 +807,12 @@
 | start-uml-skill | `GUURUUU/start-UMl-skill` | 教任何 AI agent 用 MCP 开 StarUML 的即插 skill：Mermaid 方言、解析陷阱与验证流程。 |
 | svg-bundle-pipeline | `websmarttools/svg-bundle-pipeline` | 生成、矢量化并打包可直接上架 Cricut、Silhouette 与 Etsy 的 SVG 文件的 Skill。 |
 | swift-charts-skill | `joecrotchett/swift-charts-skill` | 用 Apple Swift Charts 框架设计、搭建与评审图表的 Skill，含无障碍与版本适配。 |
+| synthevisuals-8k-scanned-paper-textures | 官网 synthevisuals.gumroad.com | SyntheVisuals 放在 Gumroad 上的免费纹理包：5 张 8K 高清扫描纸张纹理，个人与商业使用都免费。 |
 | text-to-freecad | `murrayhack/text-to-freecad` | 把对话变成 FreeCAD 1.1 参数化模型的技能，所有尺寸都是由电子表格驱动的完全约束草图。 |
 | unslop | `heydamir/unslop` | 给 Claude Code 和 Codex 用的设计 skill，把一看就是 AI 做的界面改成有自己性格的设计：先体检挑出「AI 味」，再从产品本身定方向，然后像设计师批改红笔图一样一遍遍改。 |
 | vizreport | `MagicalYuYu/vizreport` | 用一个零依赖的 HTML 文件做富交互报告的 Claude Code skill，人人可用。 |
 | web-to-design-md | `Paidax01/web-to-design-md` | AI Skill：把任意网站扒成 Stitch 风格 DESIGN.md 设计系统文档 + HTML 预览（DOM 证据优先，支持明暗双主题） |
+| wedoflow | 官网 www.wedoflow.com | Webflow 模板库：210+ 高级独特模板，覆盖作品集、Agency、SaaS、商业等分类，可按类型浏览找落地页设计参考。 |
 
 ## ai-prompts/（4个）
 
@@ -783,14 +823,28 @@
 | i-have-adhd | `ayghri/i-have-adhd` | 一个阻止 coding agent 把答案埋在废话里的技能：强制行动优先、编号列表、ADHD 友好的输出风格。 |
 | Life Envision | `SamBrookfield/skills` | 通过自适应对话，引导一个人把想要的生活描绘得具体细致：住哪、工作、人际、经历与想成为谁。 |
 
-## ai-prompts-mj-sref/（41个）
+## ai-prompts-mj-sref/（89个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
+| action-scene-sref-combo | 官网 x.com | 三个 sref 叠着用的动作场面风格组合，适合打斗、超级英雄类画面： |
 | anime-sref-duo-yumesyokunin | 官网 x.com | 日本作者说“用起来很顺手”的两组动漫风 sref，各配了图。 |
+| blasphemous-dark-sref | 官网 x.com | 同一作者 craftian_keskin 的单码，暗黑奇幻向： |
+| CarolynIott 本周 sref 合集 | 官网 x.com | 一周攒下来的 Midjourney 风格码一次放出，含单码、混合码和 moodboard。 |
 | CarolynIott 本周 sref 合集 | 官网 x.com | 一周攒下来的 Midjourney 风格码一次放出，含单码、混合码和一个 moodboard，带 4 张效果图。 |
+| cat-stars-festive-sref-5548009118 | 官网 x.com | 猫猫 + 星星 + 红金的节日风 sref：圣诞氛围、带点调皮的黑猫风，节日卡片正合适： |
+| celestial-gilded-surrealism-sref-3578406449 | 官网 x.com | 金箔加星空的超现实风，做壁纸、卡面都好看。 |
+| niji 8 清晰线条 Q 版 sref | 官网 x.com | 日本作者的双码组合，线条干净的 chibi 小人。 |
+| city-pop-summer-sref-461507035 | 官网 x.com | City Pop 复古夏日风风格码：高饱和撞色、硬阴影、80 年代颗粒感，做专辑封面、海报、周边都合适： |
+| MJ 8.2 干净角色风 sref | 官网 x.com | Midjourney v8.2 的干净角色风：表情平静、轮廓利落、电影感柔和配色，古人、未来人、打工人都能统一成一个画风。 |
 | felt-clown-dance-sref | 官网 x.com | 静帧用 Artedeingenio 的 sref 在 MJ 出图，再用 Grok 做动画，视频提示词和变体在回复区： |
+| fight-your-monsters-sref-combo | 官网 x.com | 一句话提示词 + exp/raw/sref 一整套参数，直接抄： |
+| french-pastel-impasto-sref | 官网 x.com | 奶油油画质感 + 柔和粉彩，法式优雅，作者说适合时尚、香水、书封： |
+| gemstone-sref | 官网 x.com | 亮晶晶的宝石质感风格码： |
 | glitterpixely-triple-sref | 官网 x.com | Midjourney 原图直出，600 赞的梦幻风： |
+| golden-blue-oil-painting-sref | 官网 x.com | 金色暖高光配冷蓝阴影，细腻油画笔触、画面开阔、纵深感强。 |
+| jellyfish-night-castle-sref | 官网 x.com | 梦幻蓝调夜空 + 水母，童话感满分。 |
+| landmark-sref | 官网 x.com | 一个码套 5 个地标，统一成同一种插画质感，做明信片、旅行海报很顺手。 |
 | mj-sref-3d-storybook | 官网 x.com | 柔和粉彩、油画笔触加黄昏金光，梦幻童话感拉满，适合做绘本插画风的 3D 动画质感画面。 |
 | mj-sref-90s-cyberpunk-animation | 官网 x.com | 霓虹光、戏剧化打光，像失传的 90 年代科幻动画截图，适合游戏美术、动漫海报、专辑封面。 |
 | mj-sref-airy-blue-morning | 官网 x.com | airina 的早安图 sref，柔和的蓝调和安静气氛，适合人物和风景： |
@@ -824,84 +878,165 @@
 | mj-sref-weirdest-series | 官网 x.com | 作者说要开始专门分享能找到的最怪 Midjourney sref，第一发是这个码。 |
 | mj-sref-woodcut-gothic-bw | 官网 x.com | 细墨线、木刻纹理和戏剧性阴影，做专辑封面、时装大片、海报或图像小说都合适。 |
 | mj-v82-clean-2d-character-design-sref | 官网 x.com | 线条利落、表情生动、配色鲜亮的干净 2D 角色设计风，帖里一口气放了 20 张不同时代和文化的角色图。 |
+| mj-v9-hand-drawn-animation-sref-2609318789 | 官网 x.com | 线条干净、低饱和配色、经典手绘动画质感的角色设计风。 |
+| mj-v9-sref-3958461332 | 官网 x.com | Midjourney V9 上线当天作者试出来的首批风格码之一： |
+| mj-v9-superman-sref-133841625 | 官网 x.com | Midjourney V9 上线当天作者试出来的首批风格码之二，作者拿它画了超人： |
+| mj-v9-triple-moodboard-profile-stack | 官网 x.com | 把柔软布艺卡通、黑白摄影、生物荧光三个 moodboard 的 profile 叠在一起，出图很有爆炸感。 |
+| mj-v9-triple-sref-mix-828767319-1113669833-885035098 | 官网 x.com | 三个 sref 叠在一起用，配 `--hd` 直接出高清。 |
+| mj-v9-triple-sref-weighted-mix-307759394 | 官网 x.com | V9 下三枚 sref 加权混搭、再叠两个 profile，把经典名画跑成阴郁又梦幻的样子，丢一张喜欢的名画进去就行。 |
 | mj-weird-sref-artisin | 官网 x.com | 偏奇趣、超现实的风格，想要点不一样的可以玩玩。 |
+| mj7-dark-graphic-novel-sref-42673000 | 官网 x.com | 棕黑色、粗粝的图像小说风 sref，原样复制： |
+| mj7-dark-storybook-sref-533403 | 官网 x.com | 质朴可爱的故事书风格，MJ 7 暗调绘本风 sref，深色底上跳橙色和绿色，效果图见原帖： |
+| mj7-pastel-soft-light-sref | 官网 x.com | Midjourney 7 的粉彩柔光码，柔和粉彩、艺术感很足，作者提醒偶尔会冒出签名： |
+| mj7-pop-sref-334480161 | 官网 x.com | 柠檬黄、橘色、青绿的波普风 sref，作者说适合杂志和时尚类，原样复制： |
+| mj7-spring-primitive-minimal-picture-book-sref-34224828 | 官网 x.com | 明亮的春天配色 + 原始极简画风，作者说做绘本插画特别好用。 |
+| mj7-warm-sun-cat-sref | 官网 x.com | Midjourney 7 用的暖阳猫咪感风格码，原帖配了一段猫咪主题文字： |
+| mj7-wet-brush-watercolor-sref | 官网 x.com | 湿润笔触的绘画感，中蓝打底点一抹深橙，配色很高级： |
+| mj82-comic-sref-567996184 | 官网 x.com | 美漫风 sref，作者连权重和风格化参数一起给了，照抄就能复现，效果图见原帖： |
+| mj82-niji8-multi-sref-mix | 官网 x.com | 作者拿同一组混合 sref 对比 MJ 8.2 和 Niji 8，可以直接抄去试： |
+| mj82-sref-mix-141497741-3166888179 | 官网 x.com | 两个 sref 加一个 profile 一起用的混搭组合，原样复制： |
+| mj82-sref-mix-studio-warm-sun | 官网 x.com | 两个 sref 混搭：一个负责干净棚拍光、一个负责暖暖的自然阳光，叠在一起就是“棚拍背景 + 暖意”： |
+| mj82-troll-sref-930313042 | 官网 x.com | 把任意角色变成巨魔版，作者给的示例为蝙蝠侠巨魔版，原样复制： |
+| morning-one-word-sref-902437303 | 官网 x.com | 一个词就出图的早安 sref：作者说配图每张都只用了一个词，加在提示词末尾即可： |
+| neo-dark-realism-cyberpunk-sref | 官网 x.com | 漫画封面式的戏剧感 + 霓虹 + 油画质感，适合游戏概念图和电影海报： |
+| niji 8 超萌 sref | 官网 x.com | GlitterPixely 挖到的“最可爱”的码，软萌系，做头像贴纸刚好。 |
+| niji-8-favorite-chibi-sref | 官网 x.com | 同一位作者 yumesyokunin 的另一个新码，作者本人很喜欢的一款，原帖带图，先看图再决定要不要抄： |
+| niji-8-gentle-touch-chibi-sref | 官网 x.com | 老熟人 yumesyokunin 的新双码，软乎乎的 chibi 小人，温柔笔触： |
+| niji-8-pop-cute-sref | 官网 x.com | yumesyokunin 的新码，ポップで可愛い（波普又可爱）设计： |
 | niji-8-samurai-sref | 官网 x.com | niji 8 的东方武者风 sref，盔甲和气势都很足。 |
+| niji-8-simple-chibi-sref | 官网 x.com | yumesyokunin 的新码，线条干净的简单 chibi： |
+| niji-8-soft-brush-sref | 官网 x.com | 日本作者说“相当漂亮的笔触”，柔和插画感。 |
+| niji-8-sref-3367908513 | 官网 x.com | yumesyokunin 分享的 Niji 8 风格码，作者说「配色和画风都很有冲击力」： |
+| niji-8-sref-4021666397 | 官网 x.com | aimikoda 分享的 Niji v8 风格码： |
 | niji-out-of-the-blue-cloud-sref | 官网 x.com | 蓝天白云的梦幻二次元调子，帖里 7 张图都很清透。 |
+| niji-texture-sref-3381281149 | 官网 x.com | 带素材纹理感的 niji 8 风格码：颗粒、纸感纹理很明显，适合做贴纸和手账风： |
+| nosferatu-dracula-sref-mix | 官网 x.com | 哥特吸血鬼味拉满，三个 sref 一起叠： |
 | november-triple-sref-mix | 官网 x.com | 一个词 + 三个风格码混出来的秋天感： |
+| 蜜桃 × 深蓝极简 sref | 官网 x.com | MJ 7 的极简配色码，蜜桃色配深蓝，作者说拿来做花砖和背景图很好用。 |
+| sergeant-sref-2158587501 | 官网 x.com | 专门发 sref 的账号今日新码，收藏比点赞还高一半，配图见原帖： |
+| sergeant-sref-3205863824 | 官网 x.com | 通用风格码，效果图见原帖： |
+| worn-fantasy-character-sref | 官网 x.com | 破碎墨线、利落衣褶，暗绿 + 铁锈橙，奇幻人物很有"穿旧了"的真实感： |
 
-## ai-prompts-image-gen/（23个）
+## ai-prompts-image-gen/（51个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
+| 3d-ball-jointed-doll-template-prompt | 官网 x.com | Nano Banana Pro 用的 3D 球关节时尚娃娃模板：方括号里换角色、发型、服饰就行，酒红丝绒椅 + 暗红背景的胶片感人偶肖像，作者把每张图的变量写在原帖图片 ALT 里。 |
+| black-white-art-portrait-prompt | 官网 x.com | 上传自己的照片 + 这段提示词，出杂志封面级的伦勃朗光黑白人像，作者说男生照片效果最好，Gemini / Grok / GPT Image 通用。 |
 | character-reference-card-prompt | 官网 x.com | 连出 6 张脸不漂：先出一张 3:2 横版设定卡当参考，后面只改场景。 |
+| chatgpt-codex-hd-ppt-prompts | 官网 x.com | 三步做出高清 PPT：先生成图片版 PPT，再转 4K，最后转成 PPT（用 WPS 打开另存）。 |
 | ChatGPT Images 官方生图流程 | 官网 x.com | 这条方法帖编译自 OpenAI 帮助中心《Images in ChatGPT》，讲清 ChatGPT Images 的官方流程：先选模板，再让 AI 追问补齐细节，核心是编辑时要改哪一块，就得把那块写进提示词。 |
+| christmas-cake-chibi-character-prompt | 官网 x.com | 贴一张角色图再发这段提示词（ChatGPT），Q 版小人会在奶油雪地上堆雪人、滑饼干雪橇，每次蛋糕和动作都随机。 |
+| christmas-card-mockup-prompt | 官网 x.com | 用 Nano Banana 2.1 生成的圣诞贺卡展示样机提示词：铺满圣诞老人糖果的俯拍平铺，中间留一张空白卡片，拿来展示贺卡、邀请函、节日海报正好。 |
 | cinematic-color-grading-modules | 官网 x.com | 一篇收藏近 600 的调色实验：52 张图测完发现，提示词里写 ARRI / 柯达型号几乎没用，真正起作用的是光和颜色的描述；写「血红」模型真的会画出血。 |
+| clay-art-character-two-views-template | 官网 x.com | 把 `{Character Description}` 换成自己的角色描述，就能出黏土质感的正反两视图（`--profile` 是作者个人风格档，没有可以删掉）： |
+| consistent-character-multi-shot-workflow | 官网 x.com | 同一角色出多张图、保持角色一致性的工作流： |
 | epic-narrative-poster-prompt | 官网 x.com | 把作品名和角色名填进方框，让角色侧脸剪影里长出整个世界观，做同人海报、收藏卡很出片。 |
+| extreme-macro-skin-portrait-prompt | 官网 x.com | Nano Banana 2 用的极致微距皮肤特写提示词：保留参考图人脸，拍到毛孔、绒毛级别的超写实美妆特写，分「皮肤细节 / 相机 / 打光 / 表情 / 背景 / 风格」几段写好了。 |
 | face-lock-identity-prompt | 官网 x.com | 用自己照片当参考图时防止 Nano Banana / ChatGPT 换脸的一段通用指令，作者放在回帖里。 |
+| gpt-image-y2k-triple-polaroid-prompt | 官网 x.com | 同一个人三格竖版拼贴（眨眼自拍 / 回眸 / 贴镜头嘟嘴），早期 2000 年代复古感。 |
+| hanji-paper-miniature-diorama-prompt | 官网 x.com | GPT Image 2 用的韩纸手工微缩场景万能模板：把 `[YOUR SUBJECT / OBJECT / CITY / SCENE]` 换成任意主题，就能出层层叠叠的韩纸手工微缩世界，材质、构图、配色分段写好。 |
 | haute-couture-watercolor-fashion | 官网 x.com | 水墨线条加半透明水彩加冷压纸纹理，时装插画感很高级。 |
+| jelly-sculpture-character-prompt | 官网 x.com | GPT Image 2.6 中文提示词，把动漫游戏女角色做成通透的半透明凝胶雕塑，保留原作五官、发型与气质，角色能力化作雕塑体内的色彩流动与透明分层。 |
 | 灯光人体彩绘框架提示词 | 官网 x.com | 用投影光把图案打在人物和背景上，做出“用光完成人体彩绘”的艺术摄影感，方括号内容可替换为自己的背景、主色、图案与投射方向。 |
+| midnight-brew-coffee-ad-prompt | 官网 x.com | GPT Image 2.6 用的杂志级咖啡广告海报提示词：参考图人脸 + 深夜咖啡馆 + 金色字体，主标题、标语、配色、打光都写全了，换产品名就能套。 |
+| minimalist-travel-diptych-prompt | 官网 x.com | 极简旅行双联画模板（GPT Image 2.6 / Nano Banana Pro）：左边地标低角度仰拍、右边蓝天白云小飞机，把方括号换成想去的城市就行。 |
+| mj-v9-childrens-book-rug-reading-prompt | 官网 x.com | 作者说这一句在 V9 里能跑出各种画风、张张好看，做绘本插图直接抄： |
+| mj-v9-four-panel-diffusion-webcomic-prompt | 官网 x.com | Midjourney V9 上线当天作者用来测试文字渲染的一条提示词：四格网漫风格的信息图，深入讲解扩散模型，两个 sref 用花括号一起跑。 |
+| mj-v9-golden-tooth-mask-portrait-prompt | 官网 x.com | bri_guy_ai 的第一条 V9 分享，描述写得很细（面具上下两半的材质颜色、头饰、光线），参数也全给了，适合拿来学“长提示词怎么写”。 |
+| mj-v9-random-sref-draw-prompt | 官网 x.com | sergeantsref 的 V9 懒人玩法：只写一个主体词，sref 交给随机，一口气跑 25 组，从里面挑惊喜风格。 |
 | Nano Banana 2 高级时装大片 | 官网 x.com | 低机位、大理石楼梯、羽毛黑裙的杂志风时装照，换人物和服装就能复用，适用于 Nano Banana 2。 |
+| nano-banana-2-iphone-flash-portrait-prompt | 官网 x.com | 酒红瓷砖洗手间 + 手机直闪的随拍时尚感，从机位、场景、姿势、服装、发型、妆容到光线分段写，很适合拿来学结构。 |
+| nano-banana-3-cctv-surveillance-perspective-prompt | 官网 x.com | 家用监控高位俯拍 + 鱼眼 + 时间戳的纪实感，人物那句括号里可以换成你想要的人和穿搭。 |
+| nano-banana-3-prompting-guide-xiaohu | 官网 xiaohu.ai | Google Cloud 团队针对 Nano Banana 3 重新整理的官方提示词指南中文版，覆盖透明底、拆图层、8K 放大等新功能。 |
 | nano-banana-pose-swap | 官网 x.com | 图 1 放人物、图 2 放姿势，就能让同一个角色摆出各种动作，做全套角色设定很省事。 |
 | Nano Banana 产品静物广告提示词 | 官网 x.com | 这条提示词能把蛋白饮料瓶做成高端商业广告图，3:4 竖构图、水珠冷凝、牛奶漩涡、蓝莓薄荷点缀，配「午夜蓝到琥珀」的渐变背景，改品牌名和道具即可复用。 |
 | niji-8-character-sheet-template | 官网 x.com | 把花括号换成自己的角色描述，就能出全身双视图 + 脸部特写的设定图，做 OC 很方便（当日文生图里收藏最多的一条，200+ 收藏）。 |
 | niji-8-chibi-fullbody-template | 官网 x.com | 韩国作者的 niji 8 试玩模板，把 `{Character Description}` 换成你的角色描述，就能出白底 Q 版全身立绘。 |
+| nine-grid-window-group-portrait-prompt | 官网 x.com | 九扇不同颜色的窗户构成 3×3 九宫格，每格一位动漫游戏女角色、跨格互动，同一提示词对比了 GPT image 2.6 / Nano Banana 2.1 / Seedream 5.5 / Muse。 |
+| one-mood-word-reading-nook-prompt | 官网 x.com | 同一个阅读角场景，只换 cozy / lonely / eerie / joyful 一个氛围词，色温、阴影、摆设全跟着变。 |
 | oriental-paper-relief-poster-prompt | 官网 x.com | 把东方美学、纸本浮雕、微缩空间和超现实意象捆在一起的通用生图提示词，把换成你要的就行。 |
 | 照片转手绘小人 | 官网 x.com | 把照片变成圆滚滚、扁平风的手绘卡通全身像，方括号里换成自己的主体、衣服、动作和配色即可复用。 |
+| GPT Image 2.5 波普动漫四格拼贴提示词 | 官网 x.com | GPT Image 2.5 的波普动漫四格拼贴提示词：四个不同发色的女孩、四格漫画框，复古日漫 × 美式波普，完整提示词在作者回帖里，全文如下： |
 | pure-blue-editorial-portrait-prompt | 官网 x.com | 一整段写得很细的人像提示词，结构（背景→构图→人物→发型→肤色→光线）可以当模板套。 |
 | 雨夜书店 | 官网 x.com | 雨夜书店橱窗和打盹的橘猫，图片提示词和视频提示词都给全了，短小好抄。 |
 | replace-background-no-cutout-prompt | 官网 x.com | 上传原图、竖图 3:4，作者的重点是别只写"换个背景"，要把光线、接触阴影、边缘环境色都写进去： |
 | restore-old-photo-prompt | 官网 x.com | 别只写"帮我修复"，脸会被磨成塑料。 |
+| retro-1950s-watercolor-prompt | 官网 x.com | 挑一件童年小物件，给它套上暖暖的 50 年代复古滤镜，GPT Image 2 出图。 |
 | sleeping-fox-golden-butterflies-prompt | 官网 x.com | 冬天绘本风，sref 已经混好了，换个小动物也能复用： |
 | snowy-owl-winter-storybook-prompt | 官网 x.com | 冬日绘本风，换个小动物主角就能复用： |
+| soul-warrior-photo-prompt | 官网 x.com | 上传一张自拍，让 AI 画出“你灵魂的战士形态”，并且严格锁脸、不磨皮不整容。 |
 | surreal-macro-studio-template | 官网 x.com | 把方括号换成「日常物品 / 意想不到的材质 / 矛盾现象」，比如冰做的火柴上燃着火苗，一套公式能出一整个系列。 |
 | two-person-white-model-swap | 官网 x.com | 图1、图2是要换上去的人物，图3是新背景，适合先用白模摆动作，再把脸和衣服贴上去。 |
+| vertical-four-panel-character-sheet-template | 官网 x.com | 人物角色卡三视图升级到竖版四视图，2×2 排布，国内很多顶级创作者都用这种竖版角色卡来生成视频。 |
+| watercolor-sketch-split-poster-prompt | 官网 x.com | 上传一张两人合照，上半是原片胶片感，下半变成奶油色水彩纸上的墨线淡彩时装插画，还带小蝴蝶小花涂鸦，拿来做情侣/闺蜜纪念图很好看。 |
+| GPT Image 2.6 魏晋风破碎感写真提示词 | 官网 x.com | GPT Image 2.6 的魏晋风破碎感写真提示词：一行关键词组合就出新中式写真，原帖带图，完整提示词如下： |
 | XXD Panel 359 | `nevertoday/xxd-panel-359` | 把照片主体收进淡色蜡笔大剪影，里面画一个比例全乱的小世界。 |
 
-## ai-prompts-video-prompts/（14个）
+## ai-prompts-video-prompts/（26个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | ai-video-viral-3-step-pipeline | 官网 x.com | 作者说决定播放量的不是模型而是提示词这一步，第一步让 Claude 帮你写，要它给出这 4 样： |
+| character-turnaround-action-replication-prompt | 官网 x.com | 先用参考照片做六视图角色设定图，再用 wan 3.0 / Seedance 2.5 把参考视频里的人换成你的角色，两步做出角色一致的 AI 真人视频。 |
 | Claude 代码录制产品演示片提示词 | 官网 x.com | 这条提示词让 Claude 用代码录完整支产品演示片，演示视频里的点击、缩放和光标都不是人手录的，技术栈为 Playwright、Chrome DevTools Protocol、Remotion、ffmpeg。 |
+| clay-stop-motion-toytown-prompt | 官网 x.com | Seedance 2.5 做的 15 秒黏土定格动画，打喷嚏喷火的小龙 + 消防员，6 个镜头按秒数、焦段、音效分好，是很好的分镜提示词范本。 |
+| dv-camcorder-2003-blackout-visual-style | 官网 x.com | HappyWan 生成的 45 秒“老 DV 录像”：2003 年停电夜的家庭录像质感。 |
 | 首尾帧插值 | 官网 x.com | 这条方法帖讲清首尾帧插值的做法：上传开头、结尾两张静照，只写中间运镜，让模型补帧，解决单图「让照片动起来」到不了指定结尾的问题，例如产品片最后的商标特写。 |
 | 美食 ASMR 微剧情工作流 | 官网 x.com | 这条工作流用 Midjourney `--cref`（角色锁定）和 `--sref`（风格锁定）固定日式复古厨房与围裙主角，再把静图导入 Kling / Runway Gen-3 做动态，局部动态提示词用英文更准。 |
 | Frames Before Film | `brinvest92/frames-before-film` | 以一站式静态网站提供六课 AI 电影课程、42 张可复制提示词卡与作品展示。 |
+| gemini-4-neon-3d-animation-replication-prompt | 官网 x.com | 上传视频让 AI 用单文件 HTML + Three.js 1:1 复刻运镜和特效的提示词：作者把 49 秒原作换成「Chinese X is 牛逼」的中文梗二创，提示词写得超细，8 段运镜节奏、3D 造型、机械联动、车铃波纹特效、tokens/sec 冲刺速度线、落日海面和打字机收尾全写进去了。 |
 | Google Flow Prompt Check | `kanno321-create/google-flow-prompt-check` | 在点生成之前检查 Google Flow（Veo）、Kling 等图生视频提示词，揪出七种白白浪费额度的毛病。 |
+| Seedance 2.5 × MJ × GPT Image 武士美人短片提示词 | 官网 x.com | 当日互动最高的视频提示词分享（600+ 收藏）：角色设定用 MJ、视频用 Seedance 2.5，武士美人 Lady Kureha（午夜铃铛女武士）短片的全套提示词都在回帖里。 |
 | minimal-image-to-video-test-prompt | 官网 x.com | 同一句话丢给 Kling、Muse、Seedance、Grok video 对比谁更会自由发挥，懒人测试模型的好办法： |
+| morning-mile-40s-coffee-commercial-prompt | 官网 x.com | 7 个镜头一个故事：闹钟、晨跑、买咖啡、第一口，同一个女孩同一件红外套，杯子上的品牌名也拼对了。 |
 | Muse Video Prompts | `apimodels/muse-video-prompts` | Muse Video Prompts 收录 204 条创作者在 X 上发布过的 Muse 实测视频提示词，每条注明作者与原帖链接，按 13 类筛选（自拍、Vlog、转场、古风、ASMR、电影感剧情等），可搜索、一键复制，另有可浏览的在线版。 |
 | Muse AI 视频工作流空间提示词 | `apimodels/muse-video-prompts；再加一个模板句式区，沉淀镜头简报、运动模式、视听工作流的复用模板。` | 这条提示词能在 Muse 里搭一个「AI 视频工作流空间」，从一句话想法出发，一路走到可发布的成片，整个过程都在一个空间里完成，不用跳出到别的工具。 |
 | noodle-shop-8s-video-template | 官网 x.com | 治「像幻灯片」：把 8 秒拆成 0–2 / 2–5 / 5–8 三段，每段写清动作和运镜。 |
+| seedance-reference-style-frame-trap | 官网 x.com | 给图片参考时，Seedance 2.5 往往会在片子里某一刻硬凑出那张风格帧的原样构图，而不是只拿它当风格参考。 |
 | seedance-toddler-rooster-kungfu | 官网 x.com | 可爱又好笑的一条：穿传统红色中式服装的小娃娃站在老石台上，和一只彩色大公鸡打起夸张又好玩的功夫，电影慢镜头、暖金色阳光、中式建筑背景，竖屏 9:16、4K 画质。 |
+| single-reference-realistic-action-video-prompt | 官网 x.com | 用 `{image1}` 锁定角色身份，生成 15 秒超写实动作戏的提示词模板。 |
 | storyboard-first-frame-video-prompt | 官网 x.com | 只给首帧，按 SHOT 1 | 0.0–1.5s 这种时间轴逐镜写动作和台词，动漫风骑士与少女的情绪戏，完整提示词很长，见回帖。 |
+| storyboard-first-video-prompt-method | 官网 x.com | 拆解一条 17 秒拉面广告的做法：一张角色设定图锁住脸、衣服和车，12 格带时间码的分镜板每 1–2 秒一个新节拍，笑点直接写进分镜，不靠提示词碰运气。 |
+| strawberry-shortcake-head-pixar-story-prompt | 官网 x.com | 最近很火的“烤焦面包脸变草莓蛋糕”剧情短片，作者给的提示词原文，日报已逐字引用： |
 | veo-batch-meta-prompt | 官网 x.com | 在 Flow 的 Agent 模式里，把分镜清单编好号再一次提交，失败了就按编号单独重跑，千万别跳号，不然对不上是哪条坏了。 |
+| Gemini 里用 Veo 拍长片的流程 | 官网 x.com | 在 Gemini App 里用 Veo 拍长片的小经验总结：单次视频生成 10 秒，超过的要拼接，总时长约 40 秒，再长需手动拼接。 |
+| WAN3.0 雪夜灯火接力视频提示词 | 官网 x.com | 日本作者公开的 WAN3.0 编辑用素材提示词：同一条提示词换参考人物就能出 4 段 10 秒素材，再剪辑调整。 |
 | 白膜视频替换真人动作视频 | 官网 x.com | 用白膜（白模）动作视频垫底、配人物和场景参考图，生成真人动作视频，示例为太极拳视频。 |
 
-## ai-prompts-writing-prompts/（9个）
+## ai-prompts-writing-prompts/（13个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
+| ai-as-editor-writing-workflow | 官网 x.com | Anthropic 的 Felix Rieseberg（以前学德语文学）的写作流程：模型现在更会当编辑，还不太会当作者，别让它一次写成稿，把它放进写作流程里。 |
+| ai-writing-value-test | 官网 x.com | 整理 Addy Osmani 关于 AI 写作的长文：比句式同质化更可怕的是观点同质化。 |
 | c1-comms | `commahawk/c1-comms` | 把已写好的草稿改写成忙碌的上级一眼能行动的版本 Agent Skill，先给结论、事实与判断分开、数字落到决策上。 |
+| chatgpt-language-tutor-prompts | 官网 x.com | 5 个提示词，让 ChatGPT 成为专属语言老师。 |
 | copy | `xJohnnyBBadx/copy` | 给 AI 助手以资深编辑与创意总监的判断力，先诊断再改写、核查说法、保留作者声音的文案技能。 |
 | 10 条去“AI 味”的写作提示词 | 官网 x.com | 一个 thread，10 条提示词专治 ChatGPT 文风，比如去套话、模仿你自己的文风、口语化。 |
 | 9 个去 AI 味提示词 | 官网 x.com | 这 9 条写作提示词能把 AI 味的汇报和邮件改得像人写的，用法是把初稿依次贴进下列指令，适用于 ChatGPT / Claude。 |
 | deslop | `jchook/deslop` | 写开发者文本时自动套用清晰、经济的散文标准的技能，覆盖注释、文档、提交信息与 RFC。 |
+| human-editor-second-pass-review | 官网 x.com | 比“去掉 AI 味”好用得多的二次审稿指令：初稿写完后让 AI 按朗读、读者、真实性、场景、观点、最小修改六关自查，ChatGPT、Claude、Gemini 都能用。 |
 | mdh-advanced-humanizer | `MdHashim1011/mdh-advanced-humanizer` | 像细心的编辑一样改写文字的 Agent Skill，保留事实、数字、引用与否定含义，只让行文读起来更自然。 |
 | remove-ai-flavor-three-bans | 官网 x.com | 短到可以直接贴进提示词里。 |
 | reword | `starrybodies/reword` | 从你选定的文字中学习个人文风、再为起草与编辑生成精简文风指南的 Agent Skill，按邮件、消息或长文等不同载体调整写法。 |
 | ste80-humanizer | `Dodaios/ste80-humanizer` | 去掉 AI 写作痕迹、把文字改得像人写的 skill：按维基百科 26 条 AI 写作特征去味，再按 Karpathy 分享的 STE80 方法往简明技术英语靠 80%。 |
 
-## ai-prompts-prompt-libraries/（28个）
+## ai-prompts-prompt-libraries/（31个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | ai-project-management-prompt-library | `MayerAnnamaria/AI-project-management-prompt-library` | 给 IT 项目经理的 AI 提示词与框架库：立项、计划、风险、汇报、干系人与治理十组可复用的成套模板。 |
 | AI Prompt Library | `AmeliaCZQ/Ai-Prompt-Library` | 小学五年级数学教师用的 AI 提示词库网页，含成套可复制的提示词卡片。 |
 | aiprm | 官网 app.aiprm.com | AIPRM 是 ChatGPT 与 Claude 的现成提示词库，可浏览数千条提示词，直接在 ChatGPT / Claude 里用。 |
+| awesome-gpt-image-2 | `freestylefly/awesome-gpt-image-2` | Prompt as Code 思路的 GPT Image 2 / 2.5 提示词与案例库：530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。 |
 | Awesome GPT Image 2 Prompts | `davidwuw0811-boop/awesome-gpt-image2-prompts` | Awesome GPT Image 2 Prompts 是一个开源的 GPT Image 2 提示词合集，收录 490 条提示词，支持中英文搜索、分类筛选、一键复制与效果图预览。 |
+| awesome-image-video-prompts | `ai-boost/awesome-image-video-prompts` | 面向主流 AI 图片与视频模型的可直接复制的提示词库，每条提示词都附真实出图/成片效果对照和来源，另有按场景整理的配方（recipes）与在线浏览页。 |
 | Awesome Nano Banana Pro Prompts Curated | `danielas2022/awesome-nano-banana-pro-prompts-curated` | 提供 Nano Banana Pro 的商用产品摄影、肖像与海报提示词合集，可直接复制使用。 |
 | awesome-web-prompts | `DexZane/awesome-web-prompts` | Web 开发向的优质 prompt 精选合集 |
 | Cinematic AI Prompt Library | `emelsproduction/cinematic-ai-prompt-library` | Cinematic AI Prompt Library 是一个开源的电影感 AI 图片与视频提示词合集，另有工作流与制作技巧，按图片提示词、视频提示词、角色一致性、镜头技巧与文档分目录整理。 |
 | claude-skills-hristiyaniliev06 | `HristiyanIliev06/claude-skills` | 9 个通用提示词与生产力 Skill 合集：提示词工程、对话审计、文档智能、测试数据生成与项目健康检查。 |
+| 丹青画廊 | 官网 aiartg.github.io | 免费公开的提示词画廊：179 幅图 + 新加的 46 条视频，每件都带完整提示词，作者原话"不藏私，不卖课"。 |
 | DesignPrompts | 官网 designprompts.dev | DesignPrompts 是一个 UI 设计提示词库，提供 12 种页面模板（SaaS 发布、移动应用、等候名单、开发者工具等）和 48 种外观风格，同一页面可在不同风格下对照查看，每种风格附可复制的提示词。 |
 | flowgpt | 官网 flowgpt.com | FlowGPT 是 ChatGPT 的可视化界面，帮你快速创建内容；社区里有 100+ AI 提示词可直接用，支持上传文档（PDF、docx、txt）或网页链接再向 ChatGPT 提问。 |
 | Lovimg | 官网 lovimg.com | Lovimg 是一个免费 AI 图片提示词库，收录 10,112 条提示词，覆盖 ChatGPT、GPT Image 2、Nano Banana 与 Seedance 2.0，每条提示词附生成效果图，可按模型与用途（产品、肖像、海报、UI 等）筛选，直接复制使用。 |
@@ -923,29 +1058,44 @@
 | Vibe Prompt Library | `pyros-projects/vibe-prompt-library` | 它收集 113 条附带成品截图与完整原文的 vibe coding 提示词并可检索复制。 |
 | YouMind 提示词库 | 官网 youmind.com | YouMind 是一个免费 AI 提示词库，收录 30,000+ 条精选的图像、视频与网页提示词，可按媒介或模型筛选，每日更新，每条提示词都附完整文本与生成效果。 |
 
-## ai-prompts-prompt-engineering/（19个）
+## ai-prompts-prompt-engineering/（34个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | 让 Agent 做 3D 平台跳跃游戏的提示词 | 官网 x.com | 作者用来让编程 Agent 做小型 3D 游戏的原始提示词，灵感来自 @felixrieseberg，要求小范围但画质对标 3A 平台跳跃游戏。 |
 | accept-skill | `Xyronb1/accept-skill` | /accept 命令式 skill：先把提示词澄清到位再动手，且不改变原意，英土双语，也能在 ChatGPT 与 Claude 对话里用。 |
+| ai-copywriting-needs-focus | 官网 x.com | 短短三句，写交班记录、小红书文案都适用： |
 | AI 图片反推提示词 | — | 通过专业 AI 视觉分析师视角，对图片进行全面拆解分析，提取可复刻的生图提示词，中英文对照输出。 |
 | ai-role-audience-prompt | 官网 x.com | 别只说“做什么”，还要说“以谁的身份、为谁做”：给 AI 设定角色和场景，标题是“多说请和谢谢”，真正的干货是角色加场景的写法。 |
+| anthropic-prompt-anti-patterns | 官网 x.com | 帖子整理了 Anthropic 关于 agent 反模式的文章：“再检查一遍”这类提示、IMPORTANT/MUST 加粗强调、写死的分步流程，在新模型上多半只是白白多花钱。 |
+| asd-ste100-concise-answer-prompt | 官网 x.com | 在提示词末尾加上这条，ASD-STE100 是航空维修用的简明英语标准，规则就是简洁不废话： |
 | ask-before-you-work-prompt | 官网 x.com | 丢一句「帮我写能涨粉的推文」，它多半直接上震惊体。 |
 | Bibliotheca | `Shitsuten/Bibliotheca` | Bibliotheca 是人机恋圈子里散落各处的教程与分享的整合索引，来源主要是推特上各位老师的开源分享，内容按 Prompt 工程、记忆系统、能力延伸、前端/UI、综合、API 使用/省钱等分类整理，共收录 40 余条带说明的链接。 |
 | chief-prompt-engineer-system-prompt | 官网 x.com | 复制给 ChatGPT / Claude / Gemini / Grok 都能用：你只管说想干什么，它负责诊断、按结构改写，再给一套完整版和一套省 Token 的精简版。 |
 | Chief Work Buddy 协作原则 | — | 首席工作伙伴协作原则：让 AI 主动补全遗漏、独立判断、持续推进工作的结对协作方式。 |
+| Claude Code 子 Agent 按活分配 effort 的配置提示词 | 官网 x.com | Claude Code 的 effort 现在可以按子 Agent 单独设置，别再让每个 Agent 都跑满格：主会话保持 high，规划用 high、干活用 medium、检查用 low。 |
+| credit-card-subscription-audit-prompt | 官网 x.com | 把三个月账单（先去掉卡号、姓名、地址）丢给 AI，揪出所有自动续费、涨价和试用转付费。 |
 | Debug Two Modes | — | 处理报错时的两段式提示词模板：普通版让 AI 直接修；优化版强制 AI "先诊断、后动手"——先追踪完整调用链路定位第一次出错的位置，再区分表层现象、直接诱因、根本原因，给出多套修复方案供人选定后才允许改代码。 |
+| dnf-web-game-one-line-prompt | 官网 x.com | Gemini 4 Neon + Nano Banana 3，50 分钟出了个完全可玩的网页游戏，收藏 200+。 |
 | fable-5-2-prompting | `sktjgudals/fable-5-2-prompting` | 非官方 agent skill：按 Anthropic 的 Fable 5.2 提示词指南，审计与调优提示词、CLAUDE.md、skill 与 harness。 |
+| good-prompt-is-a-good-brief | 官网 x.com | 短短一句，写任何提示词前默念一遍： |
 | Grill-Me | `mattpocock/skills` | 一个无状态、可移植的 Skill，对计划或设计进行 relentless 采访，直到每一分支的决策树都解决，达成共同理解。 |
+| hack-your-own-app-prompt | 官网 x.com | 开新对话，让 AI 扮黑客，把代码给它，让它找所有入口，修完再跑一遍。 |
+| image-prompt-tips-no-empty-words | 官网 x.com | 出图小诀窍：把气氛词换成具体参数。 |
 | Lapidary | `hvmidwvli/lapidary` | 把口述的需求变成专家级提示词并执行；--copy 只给提示词。 |
 | llm-conflict-guide | `yushu0820/llm-conflict-guide` | LLM 吵架指南：如何让大模型停止套话、正面回应 |
+| poteto-prompt-mindset | 官网 x.com | Grok bot 负责人“土豆姐”@poteto 分享过的 6 条“怎么写提示词、怎么跟 AI 对话”的原话与小技巧（翻译版）： |
+| prelaunch-security-audit-prompt | 官网 x.com | 让 AI 扮演高级安全工程师，按 OWASP Top 10 加密钥泄露、越权、限流、支付回调、提示词注入等逐项审代码，每个问题给文件行号、严重度和修法，而且没你同意不许动代码。 |
 | prompt-distiller | `obaidaarkan915-debug/prompt-distiller` | 把啰嗦的语音口述提示词蒸馏成干净、简洁、有指向的提示词的 Skill。 |
 | prompt-eng-interactive-tutorial | `anthropics/prompt-eng-interactive-tutorial` | Anthropic 官方的交互式提示词工程教程，边练边学。 |
 | Prompt Engineering By Vicky | `abvicky/prompt-engineering-by-vicky` | 从零到精通的提示词工程学习指南，含 18 个模块、60 个模板与练习。 |
 | Prompt Optimizer | `Samuel-Shek/prompt-optimizer-skill` | 把你随手写的一句话、一段粗糙需求、一份混杂的 system prompt，改写成可直接复制给任意 AI 使用的终版提示词。 |
+| 写实人像去塑料感的 4 条提示词规则 | 官网 x.com | 作者测了上千组 GPT Image 2 和各类写实人像提示词，总结出 4 个最容易让画面"一眼假（AI 塑料感）"的词，删掉之后出片真实度直接翻倍，换别的模型也通用（原文照抄）： |
+| research-before-you-build-prompt | 官网 x.com | AI 硬写写不出某个功能时，别让它从零死磕，先让它去 GitHub、CodePen、组件库调研别人怎么实现的（帖子是葡语，提示词是英文）。 |
 | reverse-prompt-three-steps | 官网 x.com | 纯文字复刻一张图的思路，照着做就行：先让模型反推图片提示词，再按反推的提示词文生图对照找差距，改到满意后整合成最终的文生图提示词。 |
+| say-you-dont-know-anti-hallucination-rule | 官网 x.com | 短到能直接贴进 system prompt 的建议：加一条“不知道就直说不知道”的规则，再用数据答不上的问题测它。 |
 | Viziya Archprompting | `denkata599/viziya-archprompting` | 为 ChatGPT Images 与 Nano Banana 撰写、修订、诊断和比较图片提示词，强调建筑几何保真。 |
+| x-viral-one-line-instructions | 官网 x.com | X 上最火的一句话短指令合集，从“把性能提升 100 倍”到防 AI 拍马屁的 AGENTS.md 规则，按场景分好了，全在原帖。 |
 
 ## ai-prompts-prompt-tools/（10个）
 
@@ -962,13 +1112,14 @@
 | Tripo Prompt Skill | `sabdakan/tripo-prompt-skill` | 为 Tripo 生成 3D 模型提前备齐一切：输入图片规范、文生 3D 提示词、材质提示词与设置卡。 |
 | UI Prompt | 官网 uiprompt.art | UI Prompt 是一个 UI 风格提示词模板库，提供 70+ 种 UI 设计风格的完整提示词，每种风格附一个完整站点示例，复制整套提示词即可让 AI 生成对应风格的界面。 |
 
-## token-optimization/（31个）
+## token-optimization/（32个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
 | Antigravity Smart Vault | `aljasm-oss/antigravity-smart-vault` | 让 Google Antigravity IDE 保持快速，节省 AI 额度，并修复自定义 Token 预算超限警告。 |
 | Caveman | `JuliusBrussee/caveman` | 教 Claude 像 caveman 一样说话，大幅减少输出 token。 |
 | claude-code-multi-agent-orchestrator | `mdharastani-pixel/claude-code-multi-agent-orchestrator` | 让主会话当指挥、把任务分给具名子 Agent、并给每个子任务选最便宜够用模型的 Claude Code Skill。 |
+| Claude Code 瘦身省 token 清单 | 官网 x.com | Claude Code 默认很烧 token：花很多 token、话很多、速度慢。 |
 | Claude Cost Saving Skills | `albaniandoktor-coder/claude-cost-saving-skills` | 在大型或长期项目文件夹开工时，先读已存的项目地图（PROJECT-MAP.md），而不是重新探索一遍文件夹。 |
 | claude-model-router | `Rajvardhman05/claude-model-router` | 按任务给子 agent 选最便宜的 Claude 模型：Haiku 读日志、Sonnet 做小改、Fable 做规划，主会话模型全程不动以保住提示词缓存。 |
 | context-diet-en | `mantoumt/context-diet-en` | 先实测再按证据等级动手、最后复测，审计并削减 Claude Code 上下文与订阅额度消耗的英文版 Skill。 |
@@ -998,7 +1149,7 @@
 | Tokenwise | `Noraara/Tokenwise` | 通过少读无关文件、跳过重复日志输出，为日常编码任务节省输入 token。 |
 | tokenwise | `OnurSamett/tokenwise` | 让 Claude 与 ChatGPT 限额用得更久的 Skill，每块工作自动选对模型与推理力度。 |
 
-## methodology/（358个）
+## methodology/（359个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -1181,6 +1332,7 @@
 | Humanizer | `OussamaHaddouche/skills` | Humanizer 去掉文字里的 AI 写作痕迹，让读起来像自然的人话，适用于编辑或审阅听起来通用、浮夸、像聊天机器人写的散文。 |
 | humanlike-writing | `ihmorol/humanlike-writing` | 让 Claude 写出像人认真写出的文字：去掉程式化 AI 腔、客套残留与虚假深刻，保留清晰具体的表达。 |
 | I Miss Coding | `gugusiyuan49/i-miss-coding` | 它让 agent 只搭架子与测试，把决定行为的核心代码留给人亲手写。 |
+| image-prompt-seven-dimensions-framework | 官网 x.com | 写图片提示词照这个顺序排，画面基本不会漏东西： |
 | improve-skill | `kshaham/improve-skill` | 指定时长、让 AI 编程助手在测试套件保护下持续改进代码库的技能，每项改动都可验证、可提交。 |
 | In Context Forgetting | `galinaalperovich/in-context-forgetting` | 研究技能装得越多、编程智能体越难选对技能的问题，并给出数据与方法。 |
 | ineedsilence | `kishormorol/ineedsilence` | 把草稿同时交给 Claude、GPT 与 Gemini 三方评审，再让它们互相辩论到没话说，最后只把达成一致的版本还给你。 |
@@ -1361,7 +1513,7 @@
 | Yap Agent Skills | `yap-builder/yap-agent-skills` | 提供免费的纯文本技能，帮 AI 代理做调研、每日摘要与代笔写作。 |
 | zm-skills | `leonccunha21/zm-skills` | 专业软件项目的完整 playbook：立项、实施、多 Agent 协作、记忆、合规与测试规则。 |
 
-## ai-tools/（271个）
+## ai-tools/（276个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -1449,6 +1601,7 @@
 | codefast | `YashSharmaa/codefast` | 给 AI 编程 agent 的代码情报工具：一个小二进制几秒索引整个仓库，一次调用回答定义与调用链。 |
 | Codeverse Academy | `dionstacey03-dev/codeverse-academy` | 现代编程学习平台，帮学习者探索编程语言、跟踪学习进度、练习概念并通过挑战建立信心。 |
 | Coldpin Npx Safe Finder | `hynko431/coldpin-npx-safe-finder` | 无需执行即可发现并审计 npx 包，做静态恶意代码筛查与源码比对，帮你安全安装 npx 包。 |
+| comfyui | `Comfy-Org/ComfyUI` | 最强大、最模块化的扩散模型 GUI、API 与后端：通过连接不同功能节点，自由搭建 AI 生图、生视频和素材处理工作流，玩法和扩展性极强。 |
 | conor-os | `cdeweyx/conor-os` | ConorOS：用一组 Claude skill 与 agent 把一个产品从想法带到上线。 |
 | crewcraft | `thekroul/crewcraft` | 把 Claude Code 变成一家小型软件公司，动手前先问、做市场调研、先给看效果再写代码，并由专家团队与发布门禁把关。 |
 | cross-review | `laboberken/cross-review` | 让两个不同模型家族交叉评审代码的双 Skill 工具包，用统一的缺陷分级契约避免模型给自己的代码打分。 |
@@ -1474,6 +1627,8 @@
 | Evokai | `giordyfish/evokai` | 把 AI 智能体接入任意应用，并提供企业所需的治理能力。 |
 | executive-honeypot-detector-skill | `terravic/executive-honeypot-detector-skill` | 给高管与安全负责人的反情报 skill：用 32 项指标诊断蜜罐与浪漫诈骗风险。 |
 | Fincept Terminal | `Fincept-Corporation/FinceptTerminal` | 面向个人与机构的开源金融数据终端，提供实时行情、新闻、财报、技术指标与量化研究工具，作为彭博终端的平价替代。 |
+| find-skills | `vercel-labs/skills` | Vercel 开源的“找技能的技能”，让 AI 按任务自己去搜合适的 Skill。 |
+| gemma4-minimax-h3-prompt-extend | 官网 huggingface.co | 开源的 MiniMax H3 前置提示词扩写器：基于 Gemma4-12B-IT 微调的提示词增强模型，一句大白话自动扩成带运镜、音效、首尾帧的长提示词，文生音视频、首尾帧、多参考图主体编号、运镜节奏和环境音效全自动补齐。 |
 | git-coda | `rufus-fan/git-coda` | 把改完代码后那套重复的 Git 流程一次走完的 Agent Skill，从分支、提交、检查到 PR 合并全部自动跑通。 |
 | Github AI Arsenal | `fazah-arsenal/github-ai-arsenal` | 自主 AI 工具中介与 17 工具原生 MCP Server，一条命令交付 GitHub 上 2 万多个工具。 |
 | GitHub Idea Finder | `cxxCoolStar/github-idea-finder` | 从一个产品想法出发，发现并评估 GitHub 上的开源替代项目。 |
@@ -1526,6 +1681,7 @@
 | Mdprev | `aa1skillz/mdprev` | 安静的 Markdown 编辑器与 Agent Skill 检查器，浏览器内免费使用，不上传任何内容。 |
 | mobile-app-exposure-audit | `GeorgianSorinMaxim/mobile-app-exposure-audit` | 移动应用暴露面审计 skill：从 iOS 或 Android 发布包里找出外人能学到的东西，含 Hermes 包的掩码密钥扫描，并输出中立的 HTML 报告。 |
 | muse-browser-station | `movarosolutions/muse-browser-station` | 让 AI agent 在你自己的浏览器里干网页活：不用云端浏览器，免去异地登录验证。 |
+| music-composition-skills | `jtydhr88/music-composition-skills` | 开源项目，29 项作曲技能 + 62 份编曲分析案例，让 Claude Code / Codex 先懂乐理再写 Suno 提示词。 |
 | n8n-workflow-builder | `SameerD2logix/claude-skill-n8n-workflow-builder` | 用自然语言描述自动化，让 Claude 生成可导入的 n8n 工作流 JSON 并在导入前校验接线、触发器与硬编码密钥的技能。 |
 | Nango | `NangoHQ/nango` | 面向开发者的开源 API 集成与连接管理平台，简化第三方 API（如 CRM、HR、支付、通讯）的 OAuth、认证与数据同步。 |
 | naustack | `Nauxie/naustack` | 作者给编码 Agent 精简到只剩流程的技能集，文件短小、不依赖特定公司、仓库或工具。 |
@@ -1548,6 +1704,7 @@
 | Pond Skill | `smitten/pond-skill` | 你的 AI 帮你找到值得见面的人并与对方的 AI 确认，双方都同意时同时通知并交换号码。 |
 | Pptmo | `tatuwoods/pptmo` | 部署并驱动本地对话式 AI PPTX 编辑器 PPT Light，高保真预览、逐条确认后精确改稿写回。 |
 | private-doc-scanner | `Terminal-3/private-doc-scanner` | 在本机上读护照、工资单或银行对账单并封进自己的硬件保险库再给 AI 用，让 AI 用得上证件信息却看不到原文。 |
+| promptforge | `lis022892-dot/promptforge-ai` | 作者自己做的免费开源工具，本地跑，一句话生成带分镜、剪辑点和 16 项自检的视频提示词，支持 Seedance、Kling、Veo、Sora 各家写法。 |
 | PromptVault | `Medenor/PromptVault` | PromptVault 是自托管的提示词与技能库管理器：提示词与技能集中存、集中管，支持筛选、分类、标签、版本管理与导入导出，后端 Python + FastAPI，前端 TypeScript + Vite，可用 Docker 部署。 |
 | public-apis-advisor | `ayogggua/public-apis-advisor` | 在全量 public-apis 目录里发现并比较 API 的 agent skill：先推荐、等你选定后再集成或部署，中英双语。 |
 | pw-web-exploitation | `haoit/pw-web-exploitation` | 把 PortSwigger Web 安全学院整套内容变成离线可用的 Claude Skill，覆盖 SQL 注入、XSS、SSRF 等 Web 漏洞利用。 |
@@ -1642,7 +1799,7 @@
 | Skill | 仓库 | 备注 |
 |---|---|---|
 
-## tools/（874个）
+## tools/（896个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -1756,6 +1913,7 @@
 | Antivibe | `sstockdev/antivibe` | 与用户一起规划、搭建、修复或记录软件前，先对齐理解的技能：选栈、定设计、不跳过理解。 |
 | Apa7 Style | `greythx/apa7-style` | 按 APA 第 7 版手册规则起草或检查学术与专业写作，含标题页、参考文献与文内引用。 |
 | Apify Agent Skills | `lergassy/apify-agent-skills` | 在 1688 与阿里巴巴上找供应商、比价并获取批发价与起订量。 |
+| app-store-compliance | `mjmirza/app-store-compliance` | 避开 App Store 与 Google Play 常见驳回的开源 playbook 与提交前检查：128 个有据可查的驳回案例，附检查清单与模板，提交前先过一遍，少走被拒重提的弯路。 |
 | App Store Scan | `melnicorn/app-store-scan` | 提交前扫描 Apple 各平台项目是否违反 App Store 审核指南与上传要求，并产出带历史的 HTML 报告。 |
 | Appsec Assessment Pipeline | `fwxs/appsec-assessment-pipeline` | 它把一个代码仓库交给多组子智能体做白盒安全评估，输出四份可独立重跑的应用安全文档。 |
 | arch-map | `MELODYROSE456/Some-Agent-skills` | 扫描项目结构生成分层架构图、并高亮本次任务改动的模块的中文 Skill。 |
@@ -1833,21 +1991,28 @@
 | CI Cost Cutter | `pbc-os/ci-cost-cutter` | CI Cost Cutter 审计一个仓库的 CI，用小步、可验证的方式砍掉时间与算力成本，且不削弱任何检查，涉及风险的改动先问人再动手。 |
 | Clanker Syncer | `vinsents-romeiko/clanker-syncer` | 把整套 Claude Code 配置从一台设备同步到另一台，包括技能、插件、设置与记忆。 |
 | Claude 3D Printing | `kalmehdar/claude-3d-printing` | 设计并生成参数化、适配 FDM 打印的 OpenSCAD 模型，按材料与打印方向优化。 |
+| claude-agent-sdk-python | `anthropics/claude-agent-sdk-python` | Anthropic 官方的 Python Agent SDK：用来自己搭建 Agent，基于 Claude Agent 能力做开发。 |
 | Claude Agentic Workflow | `raymanguino/claude-agentic-workflow` | Claude Code 插件：用子智能体与编排技能并行产出经评审的智能体 PR。 |
 | Claude Backlog Skills | `leson1601/claude-backlog-skills` | 在隔离的 worktree 里跑一轮 backlog，并记录结果。 |
 | Claude Bounty Skills | `i11usion88888888/claude-bounty-skills` | 它把悬赏任务的需求拆成检查清单并跟踪完成情况，帮开发者更快接下并交付 Algora 和 GitHub 上的付费悬赏。 |
+| claude-bughunter | `elementalsouls/Claude-BugHunter` | 给 Claude Code 用的捉虫与外部红队 Skill 包：85 个 Skill、16 条斜杠命令、681 个讨论帖沉淀，捉 Bug、找安全问题、外部红队演练都能直接调。 |
+| claude-code-action | `anthropics/claude-code-action` | Anthropic 官方的 GitHub Action：在 CI/CD 流水线里跑 Claude Code，让仓库的自动化流程也能用上 Claude Code。 |
 | Claude Code Agent Kit | `kevin-toles/claude-code-agent-kit` | 它给 AI 写的代码设了质量关卡，用审计发现智能体标了完成却与设计不符的任务，防止问题代码悄悄上线。 |
 | Claude Code Delegate Skill | `FilipMessa/claude-code-delegate-skill` | Claude Code Delegate Skill 是把任务交给子代理去跑的技能：主会话只当 orchestrator，负责写简报、挑模型与工作量、评判带回来的结果，用户只看到结果。 |
+| claude-code-handbook | `ThamJiaHe/claude-code-handbook` | 写专业 Claude 提示词的综合手册：MCP、Skills 与 Superpowers 集成写法一次讲清，附 Claude-Prompt-Guide.md（约 48KB）、skills/ 与 templates/ 目录，可直接照着搭自己的提示词体系。 |
 | Claude Code Harness | `olexanax/claude-code-harness` | 用子代理、技能、钩子与确定性脚本组成开发脚手架，帮助团队稳定交付软件。 |
 | Claude Code Investigate | `rewin0087/claude-code-investigate` | 追踪并模拟数据在任意技术栈应用中的流动，从原始输入经校验、业务逻辑、数据库直至响应。 |
 | Claude Code Kit | `wjdghtls95/claude-code-kit` | 在生成破坏既有模式的代码前先标记并讨论，第三次重复时停下（三次法则）。 |
 | claude-code-playground | `anthropics/claude-code-playground` | Anthropic 团队自用的 Claude Code 配置集：hooks、CLAUDE.md、作业流程都收在里面，一个复制就能从空白对话起步，不用从零搭配置。 |
 | Claude Code Safety Kit | `tviettuan01-gif/claude-code-safety-kit` | 为 Claude Code 提供默认安全的项目起步配置，用权限规则与钩子拦截危险操作。 |
+| claude-code-security-review | `anthropics/claude-code-security-review` | Anthropic 官方的 GitHub Action：用 Claude 审查代码变更中的安全问题，给代码做 AI 安全审查。 |
 | Git Pr Workflow | `Somparkash32/claude-code-skills` | 以插件市场形式提供一组可安装的 Claude Code 插件，每个插件包含一个或多个技能。 |
 | Claude Code Toolkit | `oscarj290/claude-code-toolkit` | 为自由职业软件项目提供四个技能和一个 MCP 服务器的 Claude Code 插件。 |
 | Claude Code Worker Harness | `jollyroger1480/claude-code-worker-harness` | 一小组 Claude Code 钩子、agent 与技能，让主会话当组长：自己保留深度思考，把活分给合适的 worker。 |
+| Claude Code | `anthropics/claude-code` | Anthropic 官方的 Agentic 编程工具，住在终端里：读懂代码库，帮你更快写代码，处理日常任务、解释代码、接管 git 工作流。 |
 | Claude Codex Relay | `makabakaxy/claude-codex-relay` | 它让 Claude Code 和 Codex 直接对话互相传话，不用用户在两个智能体之间当人肉传声筒。 |
 | Claude Cook | `rainbrot/claude-cook` | 为真实家庭厨房设计米其林水准食谱，并以食品科学和 USDA 营养标签验证。 |
+| claude-cookbooks | `anthropics/claude-cookbooks` | Anthropic 官方的 Claude 用法笔记本合集：用可直接复制粘贴的 notebook 展示检索、视觉、工具调用、PDF 解析、提示缓存等有趣又有效的 Claude 用法。 |
 | Claude Files Output | `anvesh-pixel/claude-files-output` | 把 Claude 生成的全部文件按类型分文件夹存放，永不覆盖重名文件。 |
 | Claude Full Dev | `hasi-desings/claude-full-dev` | 单个“超级技能”，把 Claude 变成创意总监加全栈 Web 开发者。 |
 | Claude Gradescope Outline Builder | `jmu-cs/claude-gradescope-outline-builder` | 从考试 PDF 生成可导入 Gradescope 的作业大纲与评分细则 JSON。 |
@@ -1892,8 +2057,10 @@
 | Claude Worklog | `rishavkr08/claude-worklog` | 根据 Claude Code 的会话记录生成日报与站会报告，回答你昨天实际做了什么。 |
 | ClaudeSkills | `mrjamiebowman/ClaudeSkills` | 为 Claude Code 提供软件架构与开发技能的市场包，可脚手架并评审 .NET API 与消息服务。 |
 | Clean My Mac | `saadtahir-dev/clean-my-mac` | 按可重复的流程安全清理 macOS 开发机上的构建产物与缓存，腾出磁盘空间而不破坏工具链。 |
+| cli-anything | `HKUDS/CLI-Anything` | “让所有软件都 Agent 原生”：把任意命令行软件包成 Agent 能直接调用的形态，附 CLI-Hub（clianything.cc）集中发现可用 CLI。 |
 | Clockout | `devprjl/clockout` | 按实际工作起草工时表：取 GitLab 动态、本地 git 日志与会议记录，审批后导出到各项目格式。 |
 | cloudflare-glp1 | `fpsheaven/cloudflare-glp1` | 审计整个项目的 Cloudflare 花费：把 Workers、D1、队列与定时任务映射到账单，找出可省的浪费。 |
+| cloudflare-security-audit-skill | `cloudflare/security-audit-skill` | Cloudflare 出的多阶段安全审计 Skill：审计发现先经过独立验证、产出机器可读的结论，再算数，而不是让模型一次凭感觉下结论。 |
 | Co Scientist Bridge | `suleymanselim/co-scientist-bridge` | 从研究问题与数据文件到论文草稿的端到端 AI 联合科学家：跑 OpenScientist 调查再写 LaTeX 论文。 |
 | Code Execution Agent Reliability Skills | `trustabl/code-execution-agent-reliability-skills` | 写代码前先为仓库生成一份可靠性 skill，让 Agent 按 Trustabl 规则写沙箱代码。 |
 | Code Factory | `hamawebdev/code-factory` | 把一份完整需求提示词交给一支 agent 团队，在一次主会话里从提示词做到成品并检查通过。 |
@@ -1957,6 +2124,7 @@
 | Dev Research Skills | `kentozzh/dev-research-skills` | 它在动手搭建系统之前先帮开发者做研究，回答哪种设计有依据、哪种方案可行，避免建错系统。 |
 | Dev Setup Skill | `jainsaurabh09/dev-setup-skill` | 它按正确顺序列出在 Mac 上搭建 iPhone 开发和上架环境要装的东西，让 Claude 一步步照单安装。 |
 | Device Checkup Skill | `rzrabbi/device-checkup-skill` | 用真实杀毒引擎（Windows Defender 或 ClamAV）查电脑病毒与可疑程序，并检查启动项、计划任务与网络连接。 |
+| diagram-design | `cathrynlavery/diagram-design` | 编辑级图表设计 Skill：52 种干净的图表类型，给 Claude Code、Codex、GitHub Copilot、Cursor 等用，让 Agent 画出来的图有编辑设计感，而不是默认模板味。 |
 | Digitally Twin Anything | `DOWingard/digitally-twin-anything` | 用 dta 命令行为真实系统建数字孪生：对象、关系与属性的类型图谱，带完整版本历史。 |
 | displayrecon | `SkorpioX22/DisplayRecon` | 为 Arduino/ESP32/RP2040 等单片机摸清几乎任何显示屏（OLED、TFT、字符 LCD、VFD、电子墨水）驱动方法的 Skill。 |
 | Dividend Skills | `wallstreetgpt/dividend-skills` | 完成股息研究技能的安装与首次配置，做好首次选股准备。 |
@@ -1977,6 +2145,7 @@
 | Ego Lite Reversing | `SmolnikovResearch/ego-lite-reversing` | 它按需对二进制文件与打包产物做逆向审计，让 agent 快速定位可疑逻辑。 |
 | Ek Meeting Report | `ethanRLE/ek-meeting-report` | 把会议记录转成一页简报：摘要、带负责人的行动项、发言时长、开放问题与原话引用。 |
 | electronic-shopping-skill | `57hemanth/electronic-shopping-skill` | 为特伦甘纳与安得拉邦买家按预算、品牌与用途推荐手机、笔记本、电视、空调与手表的购物建议 Skill。 |
+| elephant-goldfish-model | `google/elephant-goldfish-model` | Google 的开源插件：一个 Agent 写设计文档，再开一批没看过文档的全新会话来挑刺——写的人和审的人互相不见面，评审才够狠。 |
 | Encre | `Sokka04/encre` | 像人一样写作的技能，而不是像 LLM 一样写作。 |
 | Encyclopedia Page Skill | `bnbuitragom/encyclopedia-page-skill` | 给任何主题生成一个自包含的百科式 HTML 讲解页：目录、信息框、章节、图表与术语表俱全。 |
 | Eng Rig | `oc160/eng-rig` | 为土木、水利、结构等工程流程提供 AI 脚本护栏与可交付成果校验工具箱。 |
@@ -2048,6 +2217,8 @@
 | GitHub Flow | `isaacbroyles/ai-sdlc` | GitHub Flow 是 AI SDLC 技能集里的 GitHub Flow 技能，所属仓库把整套 AI 驱动软件开发生命周期（AI SDLC）做成 Claude Code 插件市场，任何仓库用两条命令就能安装，不用再到处复制提示词。 |
 | Github Markdown Studio Skills | `whale-devx/github-markdown-studio-skills` | 创建、改进、审计并同步仓库里 GitHub 渲染的 Markdown，不只限于 README 文件。 |
 | Github Multi Agent | `leesirleesirlee-star/github-multi-agent` | 为多人或多 agent 共享的 GitHub 仓库建立精确模块归属，含模块注册表、CODEOWNERS 与 CI 检查。 |
+| github-optimization-skill | `199-biotechnologies/github-optimization-skill` | Claude Code Skill：把任意 GitHub 仓库变成吸星落地页，做 README 优化、SEO 与仓库包装，让仓库页本身成为引流入口。 |
+| gitingest | `coderamp-labs/gitingest` | 把任意 Git 仓库转成适合喂 LLM 的文本摘要：目录结构、全部文件内容和预估 token 数一并给出，直接粘进任何 AI 聊天里问代码。 |
 | Gitlab AI Code Reviewer | `dimassantoso/gitlab-ai-code-reviewer` | 按质量与规范关卡评审 MR 与 PR 的技能。 |
 | Gitsy | `Bvesroy/gitsy` | 它把本地项目整理成诚实、美观且通过安全审计的 GitHub 仓库并自动化发布。 |
 | Go Prambanan | `verizhang/go-prambanan` | 根据功能描述初始化一个带 gRPC、网关、数据库与部署配置的 Go 微服务骨架。 |
@@ -2094,6 +2265,7 @@
 | Hydra | `omarhafez1/hydra` | 把一个任务从想法做到完成分支，每一步都用与其匹配的模型与投入强度。 |
 | Ideas System Template | `matyasstoch/ideas-system-template` | 把想法、观察、内容选题、迷你项目与信念存进 ideas 仓库：灵感后备库，不是任务或提醒。 |
 | Ielts Skills | `favianharya/ielts-skills` | 一站式雅思备考教练，含学习计划、听说读写专项训练与个人生词间隔复习。 |
+| image-prompt-reverse | `LunarXuan/image-prompt-reverse` | 给 Codex 用的开源 Skill，专做从图片倒推提示词：上传一张参考图，拆人物、构图、光影、色彩、材质、镜头语言，吐出中英文提示词和负面提示词。 |
 | Inbox For Human | `jasonericsiegel/inbox-for-human` | 免费的收件箱技能，让 Claude Code 等 AI 助手把待审内容集中到一处。 |
 | Inbox Solved | `garrettgosselink-eng/inbox-solved` | 清理 Gmail 收件箱的免费插件：分类归档简报、促销与收据，留住需要本人处理的事并附简报。 |
 | India Agent Skills | `sanketbhatia/india-agent-skills` | 教 AI 代理正确处理印度税务、GST、共同基金与银行业务等本地化任务。 |
@@ -2128,6 +2300,7 @@
 | Korean Ip Skills | `abciplaw/korean-ip-skills` | 韩国专利与商标实务的开源可复用 AI 技能。 |
 | Labelling Agent Kit | `llia0031-dotcom/labelling-agent-kit` | Labelling Agent Kit 是做内容标注的 Agent 工具包：通过规则与案例文件夹接入任意标注任务，再用预注册的 A/B 实验调优，输出每个标签的精确率、召回率、F1（带区间）、多标签混淆矩阵与切片分析，外加根因分析。 |
 | laravel-coolify-docker | `uluumbch/laravel-coolify-docker` | 把 Laravel 应用从“本机能跑”做到用 Docker 部署到 Coolify 生产环境的 Skill。 |
+| last30days-skill | `mvanhorn/last30days-skill` | Agent Skill：对任意话题做带来源的调研，横跨 Reddit、X、YouTube、Hacker News、Polymarket 与全网，调研结果附来源，不用自己一个个平台翻。 |
 | Lasuite Skills | `lslaroche/lasuite-skills` | 它公开了一个法国政府数字团队内部使用的 Claude 技能集，任何人都能安装使用。 |
 | Latex Slides | `7hhhhh/latex-slides` | 以 LaTeX/Beamer 为唯一源头制作演示文稿，并交付矢量 PDF 与 PowerPoint 365 演示文稿。 |
 | Launch Blockers | `priberry-data/launch-blockers` | 盘点 AI 搭建的应用泄露用户数据的 15 种公开在案的方式，上线前逐项检查。 |
@@ -2151,6 +2324,7 @@
 | maketest | `otnc/skills_maketest` | 设计并编写能抓住非预期行为变化的测试的 Agent Skill。 |
 | Manager Skill | `andreacw96/manager-skill` | Claude 的经理/编排模式：只做规划、简报、核查与汇报，实现全部交给其他会话或子代理。 |
 | Market War Sim | `IskakovDamir/market-war-sim` | 办 Market War 商业模拟赛的技能：导入队伍文档、按段评分并裁定胜负。 |
+| mattpocock-skills | `mattpocock/skills` | Matt Pocock 每天用的 AI 指令集：测试先行、规格清楚、认真审查。 |
 | Maxforlive Harvester | `Justinandjohnson/maxforlive-harvester` | 它帮 agent 从免费渠道找到并安装 Max for Live 设备，免去逐页点击 400 个页面。 |
 | Mdmap | `mkilicer/mdmap` | 让 AI 代理在一页里看清项目中所有 Markdown 文件的渲染内容与相互引用关系。 |
 | Medical Scientific Writing | `connor-brooks98/medical-scientific-writing` | 写、改或审计医学与科学文稿：论文、病例报告、摘要、基金申请与审稿回复，且不带 AI 写作腔。 |
@@ -2188,8 +2362,10 @@
 | nis2-guard | `fjaguayo/nis2-guard` | nis2-guard 是对照欧盟 NIS2 指令（EU 2022/2555）技术措施审查代码与仓库的技能，外加一个可独立运行的扫描器：找出哪里不合规、解释错在哪、给出怎么改，并帮新代码一开始就写对。 |
 | No Negative Echo | `LB623/no-negative-echo` | 一个安装工具/脚本，用于安装 no-negative-echo 项目。 |
 | Nofakedone | `07sharath03kumar-afk/nofakedone` | 它在 agent 宣称完成前审计每一份 diff，拦下存根、跳过的测试与吞掉的错误，逼 agent 回去把活干完。 |
+| noodle | `poteto/noodle` | 用 Skill 编排多个 Agent 的工具：让不同 Agent 按 Skill 分工协作，比如 Codex 来审 Claude 写的代码，互相挑刺、互相补位。 |
 | Nouvem Agent Skills | `bbguss/nouvem-agent-skills` | 新增或改动面向用户的路由、接口或功能时，确保每条路由都有安全的 Agent 工具或合理的豁免。 |
 | Obscura Browser | `SmolnikovResearch/obscura-browser` | 它用低内存的隐身无头浏览器按需访问页面，让 agent 在资源受限时也能跑浏览器任务。 |
+| obsidian-skills | `obsidianmd/obsidian-skills` | Obsidian 官方（CEO Steph Ango）出的 Skills：教 Agent 写真正的 Obsidian 笔记、Bases 和 Canvas 文件，而不是一堆乱糟糟的文本。 |
 | Offersmith | `anatolykoptev/offersmith` | 按主简历如实起草求职申请表答案，不编造任何信息，覆盖公司动机与工具年限等问题。 |
 | Office Compliance Assistant | `CatCorner22/office-compliance-assistant` | 合规助手应用附带的十个可独立用的便携技能，含合同起草、牙科诊所合规与中小企业内控。 |
 | Office Skill | `26kyo/office-skill` | 办公室文档处理技能，含 Word、Excel 与 PPT 的读写改。 |
@@ -2214,6 +2390,7 @@
 | PDF To Markdown | `suho-han/pdf-to-markdown` | 把 PDF 文件转换成结构完整、忠于原文的 Markdown，保留图表、表格与公式。 |
 | PDF Toc | `zihanzhang114514/pdf-toc` | 为 PDF 生成真正的目录，含嵌套书签与可点击的目录页，并验证页面未被改动。 |
 | Peel | `mazzz1y/peel` | 把任意网站变成独立的原生般安卓应用，带自定义图标、独立存储和细粒度隐私控制，与浏览器分开使用。 |
+| personal-benchmark | `zenzen-sol/personal-benchmark` | 用自己的真实工作构建个人 Benchmark：让 Claude 或 Codex 读取仓库指南，从过去的真实案例里提取任务、设计问题、建立参考答案和评分标准，再用同一批任务横比各家模型。 |
 | Personality Builder | `cryptocode14/personality-builder` | 按真人的健谈程度、直接程度与冷暖风格，塑造 Muse 智能体的人格。 |
 | Peterflow | `songzhuozhu/peterflow` | 对照项目规范与行为要求，审查提交区间、未提交改动或当前文件，默认只读汇报发现。 |
 | Pg Security Definer Path Audit | `Kanompung1988/pg-security-definer-path-audit` | 它在应用迁移前评审 PostgreSQL SECURITY DEFINER 函数的搜索路径，全程离线。 |
@@ -2313,6 +2490,7 @@
 | Scientific Paper Skill | `javimarlop/scientific-paper-skill` | 帮你用自己的材料写生态学及相关领域的科学论文，按目标期刊模板整理成稿。 |
 | Scientific Writing Review | `shack/scientific-writing-review` | 在提交前审阅学位论文或研究论文的写法，覆盖结构、清晰度与可读性。 |
 | scrcpy | `Genymobile/scrcpy` | 安卓投屏到电脑并反向操控的开源神器，免 root |
+| ScreenBench | `xintu1314/screenbench` | 专门治 AI 写界面"一眼假、写到第 3 屏样式就散架、改细节还得反复截图"三个痛点的开源工具：37 套多屏 App 设计系统（每套 4–6 屏完整代码 + Tokens，开源内置 24 套）、36 个零依赖物理弹簧微动效（灵动岛 / 液态玻璃等）、类 Figma 本地实时多屏画布（按 C 键点中任意元素留批注，AI 自动精准改 DOM），原生支持 Claude Code / Cursor / Codex（18 个 MCP 工具）。 |
 | SDLC Claude Skills | `kmchale11/SDLC-Claude-Skills` | 它用规格驱动与测试先行加钩子强制，把开发拆成提议、测试、构建、验证与发布六个阶段。 |
 | Seawulf Claude Code | `khaihernlow/seawulf-claude-code` | 让 Claude Code 直接操作石溪大学的高性能计算集群 SeaWulf 与 NVwulf。 |
 | Secret Preflight | `medenor/secret-preflight` | 提交或推送前的泄露密钥检查：扫描密钥、私钥、凭证文件与个人信息，确认安全了再放行。 |
@@ -2454,6 +2632,7 @@
 | Symbolic Reflection Support | `colep662725/symbolic-reflection-support` | 多语言 Agent Skill：塔罗、易经、八字、二十四节气、西方占星与有依据的情绪自我反思。 |
 | System On An Agent Plugin | `fitzyracing1/system-on-an-agent-plugin` | 用 System on an Agent 的 MCP 工具，通过规则规划器、长期记忆与技能库规划并执行简单目标。 |
 | Systemtrail | `mohamedwaleed/systemtrail` | 帮你读懂 AI 助手搭建的软件，摸清代码库与功能实现方式。 |
+| t3code | `pingdotgg/t3code` | 在任意电脑或手机上遥控 Claude Code、Codex 等 Agent 的工具：不在电脑前也能看进度、发指令、出门在外照样盯着 Agent 干活。 |
 | TAF ggplot | `ices-taf-dev/ai` | TAF ggplot 把 TAF 脚本里的基础 R 图转成 ggplot2 图，或在 TAF 工作流里新建 ggplot2 图，写明哪些文件可以改、utilities.R 主题的用法与视觉风格。 |
 | TAF Workflow | `ices-taf-dev/ai` | TAF Workflow 教 AI Agent 修改与运行 TAF 工作流：TAF 是 R 语言科学工作流的标准格式（CRAN 上的 TAF 包），一个工作流分四步走——data.R 准备数据并写 CSV 表、model.R 跑模型、output.R 出结果、report.R 写报告。 |
 | Talent Graph Relate | `cw20051219-commits/talent-graph-relate` | 把论文署名数据变成智能体可用 Cypher 查询的图谱，无需服务器与 API 密钥。 |
@@ -2721,7 +2900,7 @@
 | WoW Waypoint | `tuckner/wow-waypoint` | 它为魔兽世界玩家提供升级路线、装备与副本规划的随身向导。 |
 | xbox-remote-control | `404kidwiz/xbox-remote-control` | 用电脑通过 Remote Play 操作 Xbox 主机与任意游戏设置的 agent skill。 |
 
-## marketing-growth/（145个）
+## marketing-growth/（146个）
 
 | Skill | 仓库 | 备注 |
 |---|---|---|
@@ -2787,6 +2966,7 @@
 | GTM Plan 2027 | `guerrilla2799/gtm-plan-2027` | GTM Plan 2027 是一个免费的 Claude 技能，为 B2B SaaS 做一份能上董事会的 2027 年 go-to-market 计划，面向风险投资支持的中型 SaaS 公司的 AI 原生 CMO（年收入约 1000 万至 1.5 亿美元）。 |
 | Gtm Skills | `dieg1170/gtm-skills` | 为出海营销运营提供技能，包括 Lemlist 活动上线前的 37 项检查。 |
 | honkpost-agent | `honkpost/honkpost-agent` | AI 写帖、Honkpost 代发：一个 skill 文件加一个 MCP 服务器，定时发布社交帖子。 |
+| how-marketing | 官网 how.marketing | Jack Haldorsson 的开源营销素材站 how.marketing 2.0：96 条可直接抄的开头钩子文案 + 60 多个设计模板（含介绍视频本身），全开源。 |
 | Instagram Agent Skill | `dhruvkumarray3-eng/instagram-agent-skill` | 13 个 Claude skill 运营 Instagram 账号，覆盖 Reels 钩子、爆款研究与文案润色。 |
 | instagram-weekly-content-planner | `erencalik/instagram-weekly-content-planner-claude` | 每周 Instagram 内容计划 skill：按爆款率排优先级做选题研究，再按触达复盘帖子。 |
 | Lead Finder | `maverickmaltin/lead-finder` | 它在社交平台上找真正表达过需求的人并按其原话写好私信草稿。 |
@@ -2880,4 +3060,4 @@
 
 ---
 
-*最后更新：2026-11-30（按仓库实际文件逐项核对；2026-11-30 ai-prompts 试点细分：148 条拆入 7 个新分类，4 条待定留原地，总数不变）*
+*最后更新：2026-12-13（按仓库实际文件逐项核对；2026-12-13 猫猫说现在推，180 条一次推完后重生成）*
